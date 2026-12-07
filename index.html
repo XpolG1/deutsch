@@ -502,6 +502,7 @@ function feedbackAudio(key) {
 // iPhone only allows speech after a tap. A silent utterance during the tap unlocks it for the delayed word.
 function unlockSpeech() {
   try {
+    if (navigator.audioSession) navigator.audioSession.type = 'playback';
     if (!('speechSynthesis' in window)) return;
     const u = new SpeechSynthesisUtterance(' ');
     u.volume = 0;
