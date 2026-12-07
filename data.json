@@ -7,7 +7,9 @@
       "english": "to be",
       "difficulty": 1,
       "pronunciation": "sein",
-      "altEnglish": [],
+      "altEnglish": [
+        "to exist"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich bin müde.",
@@ -21,7 +23,10 @@
       "english": "to have",
       "difficulty": 1,
       "pronunciation": "haben",
-      "altEnglish": [],
+      "altEnglish": [
+        "to own",
+        "to have got"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe einen Hund.",
@@ -35,7 +40,11 @@
       "english": "to become",
       "difficulty": 1,
       "pronunciation": "werden",
-      "altEnglish": [],
+      "altEnglish": [
+        "to get",
+        "to turn into",
+        "to grow"
+      ],
       "altTarget": [],
       "example": {
         "de": "Es wird kalt.",
@@ -50,7 +59,8 @@
       "difficulty": 1,
       "pronunciation": "können",
       "altEnglish": [
-        "can"
+        "can",
+        "to manage"
       ],
       "altTarget": [],
       "example": {
@@ -67,7 +77,8 @@
       "pronunciation": "müssen",
       "altEnglish": [
         "must",
-        "need to"
+        "need to",
+        "to be obliged to"
       ],
       "altTarget": [],
       "example": {
@@ -82,7 +93,9 @@
       "english": "to want",
       "difficulty": 1,
       "pronunciation": "wollen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to intend"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich will einen Kaffee.",
@@ -97,7 +110,8 @@
       "difficulty": 2,
       "pronunciation": "sollen",
       "altEnglish": [
-        "should"
+        "should",
+        "ought to"
       ],
       "altTarget": [],
       "example": {
@@ -113,7 +127,8 @@
       "difficulty": 2,
       "pronunciation": "dürfen",
       "altEnglish": [
-        "may"
+        "may",
+        "to be permitted to"
       ],
       "altTarget": [],
       "example": {
@@ -128,7 +143,9 @@
       "english": "to like",
       "difficulty": 2,
       "pronunciation": "mögen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to fancy"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich mag Musik.",
@@ -143,7 +160,8 @@
       "difficulty": 1,
       "pronunciation": "machen",
       "altEnglish": [
-        "to do"
+        "to do",
+        "to carry out"
       ],
       "altTarget": [],
       "example": {
@@ -159,7 +177,9 @@
       "difficulty": 1,
       "pronunciation": "gehen",
       "altEnglish": [
-        "to walk"
+        "to walk",
+        "to leave",
+        "to work"
       ],
       "altTarget": [],
       "example": {
@@ -174,7 +194,9 @@
       "english": "to come",
       "difficulty": 1,
       "pronunciation": "kommen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to arrive"
+      ],
       "altTarget": [],
       "example": {
         "de": "Kommst du mit?",
@@ -190,7 +212,8 @@
       "pronunciation": "fahren",
       "altEnglish": [
         "to travel",
-        "to ride"
+        "to ride",
+        "to go by"
       ],
       "altTarget": [],
       "example": {
@@ -205,7 +228,10 @@
       "english": "to see",
       "difficulty": 1,
       "pronunciation": "sehen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to look",
+        "to watch"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich sehe dich morgen.",
@@ -220,7 +246,9 @@
       "difficulty": 1,
       "pronunciation": "sprechen",
       "altEnglish": [
-        "talk"
+        "talk",
+        "to chat",
+        "to discuss"
       ],
       "altTarget": [],
       "example": {
@@ -236,7 +264,8 @@
       "difficulty": 1,
       "pronunciation": "hören",
       "altEnglish": [
-        "to listen"
+        "to listen",
+        "to listen to"
       ],
       "altTarget": [],
       "example": {
@@ -251,7 +280,9 @@
       "english": "to read",
       "difficulty": 1,
       "pronunciation": "lesen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to read out"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich lese ein Buch.",
@@ -265,7 +296,9 @@
       "english": "to write",
       "difficulty": 1,
       "pronunciation": "schreiben",
-      "altEnglish": [],
+      "altEnglish": [
+        "to write down"
+      ],
       "altTarget": [],
       "example": {
         "de": "Sie schreibt eine E-Mail.",
@@ -279,7 +312,10 @@
       "english": "to understand",
       "difficulty": 1,
       "pronunciation": "verstehen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to grasp",
+        "to get"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich verstehe dich nicht.",
@@ -293,7 +329,9 @@
       "english": "to know (a fact)",
       "difficulty": 1,
       "pronunciation": "wissen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to know"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich weiß, dass er kommt.",
@@ -307,7 +345,10 @@
       "english": "to know (a person or place)",
       "difficulty": 2,
       "pronunciation": "kennen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to be familiar with",
+        "to be acquainted with"
+      ],
       "altTarget": [],
       "example": {
         "de": "Kennst du meine Schwester?",
@@ -321,7 +362,10 @@
       "english": "to think",
       "difficulty": 1,
       "pronunciation": "denken",
-      "altEnglish": [],
+      "altEnglish": [
+        "to consider",
+        "to reflect"
+      ],
       "altTarget": [
         "glauben"
       ],
@@ -338,7 +382,8 @@
       "difficulty": 2,
       "pronunciation": "glauben",
       "altEnglish": [
-        "to think"
+        "to think",
+        "to trust"
       ],
       "altTarget": [],
       "example": {
@@ -354,7 +399,8 @@
       "difficulty": 1,
       "pronunciation": "sagen",
       "altEnglish": [
-        "to tell"
+        "to tell",
+        "to state"
       ],
       "altTarget": [],
       "example": {
@@ -369,7 +415,10 @@
       "english": "to ask",
       "difficulty": 1,
       "pronunciation": "fragen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to enquire",
+        "to question"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich frage den Lehrer.",
@@ -384,7 +433,8 @@
       "difficulty": 2,
       "pronunciation": "antworten",
       "altEnglish": [
-        "reply"
+        "reply",
+        "to respond"
       ],
       "altTarget": [],
       "example": {
@@ -399,7 +449,10 @@
       "english": "to give",
       "difficulty": 1,
       "pronunciation": "geben",
-      "altEnglish": [],
+      "altEnglish": [
+        "to hand over",
+        "to offer"
+      ],
       "altTarget": [],
       "example": {
         "de": "Kannst du mir das geben?",
@@ -413,7 +466,10 @@
       "english": "to take",
       "difficulty": 1,
       "pronunciation": "nehmen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to grab",
+        "to accept"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich nehme den Bus.",
@@ -427,7 +483,10 @@
       "english": "to bring",
       "difficulty": 1,
       "pronunciation": "bringen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to carry",
+        "to fetch"
+      ],
       "altTarget": [],
       "example": {
         "de": "Bringst du das Brot mit?",
@@ -442,7 +501,9 @@
       "difficulty": 2,
       "pronunciation": "holen",
       "altEnglish": [
-        "to get"
+        "to get",
+        "to collect",
+        "to pick up"
       ],
       "altTarget": [],
       "example": {
@@ -458,7 +519,8 @@
       "difficulty": 1,
       "pronunciation": "kaufen",
       "altEnglish": [
-        "purchase"
+        "purchase",
+        "to shop for"
       ],
       "altTarget": [],
       "example": {
@@ -473,7 +535,10 @@
       "english": "to pay",
       "difficulty": 1,
       "pronunciation": "bezahlen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to pay for",
+        "to settle"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wer bezahlt die Rechnung?",
@@ -488,7 +553,8 @@
       "difficulty": 2,
       "pronunciation": "kosten",
       "altEnglish": [
-        "to taste"
+        "to taste",
+        "to be priced at"
       ],
       "altTarget": [],
       "example": {
@@ -504,7 +570,8 @@
       "difficulty": 1,
       "pronunciation": "brauchen",
       "altEnglish": [
-        "require"
+        "require",
+        "to want"
       ],
       "altTarget": [],
       "example": {
@@ -519,7 +586,10 @@
       "english": "to find",
       "difficulty": 1,
       "pronunciation": "finden",
-      "altEnglish": [],
+      "altEnglish": [
+        "to discover",
+        "to think"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich finde meinen Schlüssel nicht.",
@@ -535,7 +605,8 @@
       "pronunciation": "suchen",
       "altEnglish": [
         "to search",
-        "to search for"
+        "to search for",
+        "to seek"
       ],
       "altTarget": [],
       "example": {
@@ -551,7 +622,8 @@
       "difficulty": 1,
       "pronunciation": "warten",
       "altEnglish": [
-        "await"
+        "await",
+        "to wait for"
       ],
       "altTarget": [],
       "example": {
@@ -566,7 +638,10 @@
       "english": "to work",
       "difficulty": 1,
       "pronunciation": "arbeiten",
-      "altEnglish": [],
+      "altEnglish": [
+        "to operate",
+        "to function"
+      ],
       "altTarget": [],
       "example": {
         "de": "Er arbeitet in Wien.",
@@ -581,7 +656,8 @@
       "difficulty": 1,
       "pronunciation": "lernen",
       "altEnglish": [
-        "to study"
+        "to study",
+        "to revise"
       ],
       "altTarget": [],
       "example": {
@@ -596,7 +672,10 @@
       "english": "to play",
       "difficulty": 1,
       "pronunciation": "spielen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to act",
+        "to gamble"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Kinder spielen im Garten.",
@@ -610,7 +689,10 @@
       "english": "to eat",
       "difficulty": 1,
       "pronunciation": "essen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to dine",
+        "to have a meal"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir essen um sieben.",
@@ -624,7 +706,9 @@
       "english": "to drink",
       "difficulty": 1,
       "pronunciation": "trinken",
-      "altEnglish": [],
+      "altEnglish": [
+        "to have a drink"
+      ],
       "altTarget": [],
       "example": {
         "de": "Trinkst du Wasser?",
@@ -638,7 +722,10 @@
       "english": "to cook",
       "difficulty": 1,
       "pronunciation": "kochen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to boil",
+        "to prepare"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich koche gern Pasta.",
@@ -652,7 +739,9 @@
       "english": "to bake",
       "difficulty": 2,
       "pronunciation": "backen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to fry"
+      ],
       "altTarget": [],
       "example": {
         "de": "Sie backt einen Kuchen.",
@@ -666,7 +755,9 @@
       "english": "to sleep",
       "difficulty": 1,
       "pronunciation": "schlafen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to be asleep"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich schlafe acht Stunden.",
@@ -680,7 +771,10 @@
       "english": "to get up",
       "difficulty": 2,
       "pronunciation": "aufstehen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to stand up",
+        "to rise"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich stehe um sechs auf.",
@@ -695,7 +789,8 @@
       "difficulty": 2,
       "pronunciation": "aufwachen",
       "altEnglish": [
-        "awaken"
+        "awaken",
+        "to wake"
       ],
       "altTarget": [],
       "example": {
@@ -710,7 +805,9 @@
       "english": "to shower",
       "difficulty": 2,
       "pronunciation": "duschen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to have a shower"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich dusche jeden Morgen.",
@@ -724,7 +821,9 @@
       "english": "to wash",
       "difficulty": 2,
       "pronunciation": "waschen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to clean"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich wasche meine Hände.",
@@ -738,7 +837,10 @@
       "english": "to put on",
       "difficulty": 2,
       "pronunciation": "anziehen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to dress",
+        "to wear"
+      ],
       "altTarget": [],
       "example": {
         "de": "Zieh bitte eine Jacke an.",
@@ -752,7 +854,9 @@
       "english": "to take off",
       "difficulty": 2,
       "pronunciation": "ausziehen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to undress"
+      ],
       "altTarget": [],
       "example": {
         "de": "Zieh deine Schuhe aus.",
@@ -767,7 +871,8 @@
       "difficulty": 2,
       "pronunciation": "tragen",
       "altEnglish": [
-        "to wear"
+        "to wear",
+        "to bear"
       ],
       "altTarget": [],
       "example": {
@@ -783,7 +888,8 @@
       "difficulty": 2,
       "pronunciation": "stellen",
       "altEnglish": [
-        "to place"
+        "to place",
+        "to set"
       ],
       "altTarget": [],
       "example": {
@@ -816,7 +922,9 @@
       "difficulty": 1,
       "pronunciation": "sitzen",
       "altEnglish": [
-        "sit down"
+        "sit down",
+        "to sit down",
+        "to be seated"
       ],
       "altTarget": [],
       "example": {
@@ -831,7 +939,9 @@
       "english": "to stand",
       "difficulty": 1,
       "pronunciation": "stehen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to be standing"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Bus steht vor dem Haus.",
@@ -845,7 +955,9 @@
       "english": "to lie",
       "difficulty": 2,
       "pronunciation": "liegen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to lie down"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Katze liegt auf dem Sofa.",
@@ -860,7 +972,9 @@
       "difficulty": 2,
       "pronunciation": "laufen",
       "altEnglish": [
-        "to walk"
+        "to walk",
+        "to go",
+        "to function"
       ],
       "altTarget": [],
       "example": {
@@ -875,7 +989,9 @@
       "english": "to fly",
       "difficulty": 2,
       "pronunciation": "fliegen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to take a flight"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir fliegen nach Rom.",
@@ -889,7 +1005,9 @@
       "english": "to swim",
       "difficulty": 2,
       "pronunciation": "schwimmen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to go swimming"
+      ],
       "altTarget": [],
       "example": {
         "de": "Im Sommer schwimme ich im See.",
@@ -923,7 +1041,9 @@
       "difficulty": 1,
       "pronunciation": "wohnen",
       "altEnglish": [
-        "reside"
+        "reside",
+        "to dwell",
+        "to reside"
       ],
       "altTarget": [],
       "example": {
@@ -939,7 +1059,8 @@
       "difficulty": 2,
       "pronunciation": "leben",
       "altEnglish": [
-        "reside"
+        "reside",
+        "to exist"
       ],
       "altTarget": [],
       "example": {
@@ -955,7 +1076,8 @@
       "difficulty": 2,
       "pronunciation": "bleiben",
       "altEnglish": [
-        "remain"
+        "remain",
+        "to stay put"
       ],
       "altTarget": [],
       "example": {
@@ -971,7 +1093,8 @@
       "difficulty": 2,
       "pronunciation": "beginnen",
       "altEnglish": [
-        "to start"
+        "to start",
+        "to commence"
       ],
       "altTarget": [
         "anfangen"
@@ -989,7 +1112,8 @@
       "difficulty": 1,
       "pronunciation": "anfangen",
       "altEnglish": [
-        "to begin"
+        "to begin",
+        "to commence"
       ],
       "altTarget": [
         "beginnen"
@@ -1006,7 +1130,10 @@
       "english": "to stop",
       "difficulty": 2,
       "pronunciation": "aufhören",
-      "altEnglish": [],
+      "altEnglish": [
+        "to cease",
+        "to quit"
+      ],
       "altTarget": [],
       "example": {
         "de": "Hör bitte auf zu reden.",
@@ -1020,7 +1147,9 @@
       "english": "to open",
       "difficulty": 2,
       "pronunciation": "öffnen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to unlock"
+      ],
       "altTarget": [],
       "example": {
         "de": "Kannst du das Fenster öffnen?",
@@ -1035,7 +1164,8 @@
       "difficulty": 2,
       "pronunciation": "schließen",
       "altEnglish": [
-        "to shut"
+        "to shut",
+        "to lock"
       ],
       "altTarget": [],
       "example": {
@@ -1051,7 +1181,8 @@
       "difficulty": 1,
       "pronunciation": "helfen",
       "altEnglish": [
-        "to assist"
+        "to assist",
+        "to aid"
       ],
       "altTarget": [],
       "example": {
@@ -1067,7 +1198,8 @@
       "difficulty": 2,
       "pronunciation": "bitten",
       "altEnglish": [
-        "to request"
+        "to request",
+        "to beg"
       ],
       "altTarget": [],
       "example": {
@@ -1082,7 +1214,9 @@
       "english": "to thank",
       "difficulty": 2,
       "pronunciation": "danken",
-      "altEnglish": [],
+      "altEnglish": [
+        "to be grateful"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich danke dir sehr.",
@@ -1096,7 +1230,9 @@
       "english": "to explain",
       "difficulty": 2,
       "pronunciation": "erklären",
-      "altEnglish": [],
+      "altEnglish": [
+        "to clarify"
+      ],
       "altTarget": [],
       "example": {
         "de": "Kannst du mir das erklären?",
@@ -1110,7 +1246,10 @@
       "english": "to show",
       "difficulty": 1,
       "pronunciation": "zeigen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to point out",
+        "to demonstrate"
+      ],
       "altTarget": [],
       "example": {
         "de": "Zeig mir dein Zimmer.",
@@ -1125,7 +1264,8 @@
       "difficulty": 1,
       "pronunciation": "bekommen",
       "altEnglish": [
-        "to receive"
+        "to receive",
+        "to obtain"
       ],
       "altTarget": [],
       "example": {
@@ -1140,7 +1280,9 @@
       "english": "to lose",
       "difficulty": 2,
       "pronunciation": "verlieren",
-      "altEnglish": [],
+      "altEnglish": [
+        "to miss out"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe meinen Schlüssel verloren.",
@@ -1154,7 +1296,9 @@
       "english": "to meet",
       "difficulty": 2,
       "pronunciation": "treffen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to hit"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir treffen uns um drei.",
@@ -1168,7 +1312,9 @@
       "english": "to visit",
       "difficulty": 2,
       "pronunciation": "besuchen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to attend"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich besuche meine Oma.",
@@ -1182,7 +1328,9 @@
       "english": "to travel",
       "difficulty": 2,
       "pronunciation": "reisen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to journey"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir reisen gern nach Italien.",
@@ -1196,7 +1344,9 @@
       "english": "to arrive",
       "difficulty": 2,
       "pronunciation": "ankommen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to reach"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wann kommst du an?",
@@ -1211,7 +1361,8 @@
       "difficulty": 2,
       "pronunciation": "abfahren",
       "altEnglish": [
-        "leave"
+        "leave",
+        "to set off"
       ],
       "altTarget": [],
       "example": {
@@ -1227,7 +1378,8 @@
       "difficulty": 2,
       "pronunciation": "einsteigen",
       "altEnglish": [
-        "to board"
+        "to board",
+        "to get in"
       ],
       "altTarget": [],
       "example": {
@@ -1243,7 +1395,8 @@
       "difficulty": 2,
       "pronunciation": "aussteigen",
       "altEnglish": [
-        "to alight"
+        "to alight",
+        "to get out"
       ],
       "altTarget": [],
       "example": {
@@ -1259,7 +1412,8 @@
       "difficulty": 3,
       "pronunciation": "umsteigen",
       "altEnglish": [
-        "to transfer"
+        "to transfer",
+        "to switch"
       ],
       "altTarget": [],
       "example": {
@@ -1274,7 +1428,9 @@
       "english": "to park",
       "difficulty": 2,
       "pronunciation": "parken",
-      "altEnglish": [],
+      "altEnglish": [
+        "to park up"
+      ],
       "altTarget": [],
       "example": {
         "de": "Hier darf man nicht parken.",
@@ -1289,7 +1445,8 @@
       "difficulty": 2,
       "pronunciation": "tanken",
       "altEnglish": [
-        "fill up"
+        "fill up",
+        "to gas up"
       ],
       "altTarget": [],
       "example": {
@@ -1305,7 +1462,8 @@
       "difficulty": 2,
       "pronunciation": "bauen",
       "altEnglish": [
-        "construct"
+        "construct",
+        "to erect"
       ],
       "altTarget": [],
       "example": {
@@ -1320,7 +1478,10 @@
       "english": "to clean",
       "difficulty": 2,
       "pronunciation": "putzen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to wipe",
+        "to polish"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich putze die Küche am Samstag.",
@@ -1336,7 +1497,9 @@
       "pronunciation": "aufräumen",
       "altEnglish": [
         "to tidy",
-        "to clean up"
+        "to clean up",
+        "to put away",
+        "to sort out"
       ],
       "altTarget": [],
       "example": {
@@ -1351,7 +1514,9 @@
       "english": "to rain",
       "difficulty": 2,
       "pronunciation": "regnen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to be raining"
+      ],
       "altTarget": [],
       "example": {
         "de": "Es regnet heute.",
@@ -1365,7 +1530,9 @@
       "english": "to snow",
       "difficulty": 2,
       "pronunciation": "schneien",
-      "altEnglish": [],
+      "altEnglish": [
+        "to be snowing"
+      ],
       "altTarget": [],
       "example": {
         "de": "Im Winter schneit es oft.",
@@ -1380,7 +1547,9 @@
       "difficulty": 2,
       "pronunciation": "passen",
       "altEnglish": [
-        "to suit"
+        "to suit",
+        "to match",
+        "to be convenient"
       ],
       "altTarget": [],
       "example": {
@@ -1395,7 +1564,9 @@
       "english": "to hope",
       "difficulty": 2,
       "pronunciation": "hoffen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to expect"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich hoffe auf gutes Wetter.",
@@ -1409,7 +1580,10 @@
       "english": "to love",
       "difficulty": 2,
       "pronunciation": "lieben",
-      "altEnglish": [],
+      "altEnglish": [
+        "to adore",
+        "to be in love with"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich liebe dich.",
@@ -1424,7 +1598,8 @@
       "difficulty": 2,
       "pronunciation": "weinen",
       "altEnglish": [
-        "weep"
+        "weep",
+        "to sob"
       ],
       "altTarget": [],
       "example": {
@@ -1439,7 +1614,9 @@
       "english": "to laugh",
       "difficulty": 2,
       "pronunciation": "lachen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to chuckle"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir lachen viel zusammen.",
@@ -1453,7 +1630,9 @@
       "english": "to smile",
       "difficulty": 2,
       "pronunciation": "lächeln",
-      "altEnglish": [],
+      "altEnglish": [
+        "to grin"
+      ],
       "altTarget": [],
       "example": {
         "de": "Sie lächelt freundlich.",
@@ -1467,7 +1646,9 @@
       "english": "to forget",
       "difficulty": 2,
       "pronunciation": "vergessen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to leave behind"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe seinen Namen vergessen.",
@@ -1481,7 +1662,10 @@
       "english": "to plan",
       "difficulty": 2,
       "pronunciation": "planen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to schedule",
+        "to design"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir planen eine Reise.",
@@ -1495,7 +1679,9 @@
       "english": "to spend",
       "difficulty": 2,
       "pronunciation": "ausgeben",
-      "altEnglish": [],
+      "altEnglish": [
+        "to use up"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich gebe zu viel Geld aus.",
@@ -1509,7 +1695,9 @@
       "english": "to save",
       "difficulty": 2,
       "pronunciation": "sparen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to economise"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich spare für ein Auto.",
@@ -1523,7 +1711,10 @@
       "english": "to earn",
       "difficulty": 2,
       "pronunciation": "verdienen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to deserve",
+        "to make money"
+      ],
       "altTarget": [],
       "example": {
         "de": "Er verdient gut.",
@@ -1538,7 +1729,9 @@
       "difficulty": 2,
       "pronunciation": "mitnehmen",
       "altEnglish": [
-        "to take with you"
+        "to take with you",
+        "to bring",
+        "to take away"
       ],
       "altTarget": [],
       "example": {
@@ -1555,7 +1748,8 @@
       "pronunciation": "anrufen",
       "altEnglish": [
         "to phone",
-        "to ring"
+        "to ring",
+        "to call up"
       ],
       "altTarget": [],
       "example": {
@@ -1570,7 +1764,10 @@
       "english": "to send",
       "difficulty": 2,
       "pronunciation": "schicken",
-      "altEnglish": [],
+      "altEnglish": [
+        "to dispatch",
+        "to mail"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich schicke dir ein Foto.",
@@ -1585,7 +1782,8 @@
       "difficulty": 2,
       "pronunciation": "zurückkommen",
       "altEnglish": [
-        "return"
+        "return",
+        "to return"
       ],
       "altTarget": [],
       "example": {
@@ -1601,7 +1799,9 @@
       "difficulty": 3,
       "pronunciation": "verlassen",
       "altEnglish": [
-        "depart"
+        "depart",
+        "to depart",
+        "to quit"
       ],
       "altTarget": [
         "weggehen"
@@ -1619,7 +1819,8 @@
       "difficulty": 2,
       "pronunciation": "abholen",
       "altEnglish": [
-        "to collect"
+        "to collect",
+        "to fetch"
       ],
       "altTarget": [],
       "example": {
@@ -1635,7 +1836,8 @@
       "difficulty": 2,
       "pronunciation": "einschalten",
       "altEnglish": [
-        "turn on"
+        "turn on",
+        "to connect"
       ],
       "altTarget": [],
       "example": {
@@ -1651,7 +1853,8 @@
       "difficulty": 2,
       "pronunciation": "ausschalten",
       "altEnglish": [
-        "turn off"
+        "turn off",
+        "to shut off"
       ],
       "altTarget": [],
       "example": {
@@ -1666,7 +1869,10 @@
       "english": "to use",
       "difficulty": 2,
       "pronunciation": "benutzen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to employ",
+        "to utilise"
+      ],
       "altTarget": [],
       "example": {
         "de": "Darf ich dein Handy benutzen?",
@@ -1683,7 +1889,8 @@
       "altEnglish": [
         "to taste",
         "attempt",
-        "to sample"
+        "to sample",
+        "to try out"
       ],
       "altTarget": [],
       "example": {
@@ -1699,7 +1906,8 @@
       "difficulty": 2,
       "pronunciation": "versuchen",
       "altEnglish": [
-        "attempt"
+        "attempt",
+        "to try out"
       ],
       "altTarget": [],
       "example": {
@@ -1714,7 +1922,9 @@
       "english": "to taste",
       "difficulty": 2,
       "pronunciation": "schmecken",
-      "altEnglish": [],
+      "altEnglish": [
+        "to be tasty"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Suppe schmeckt gut.",
@@ -1728,7 +1938,10 @@
       "english": "to feel",
       "difficulty": 2,
       "pronunciation": "fühlen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to sense",
+        "to perceive"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich fühle mich heute gut.",
@@ -1743,7 +1956,8 @@
       "difficulty": 2,
       "pronunciation": "heiraten",
       "altEnglish": [
-        "wed"
+        "wed",
+        "to get married"
       ],
       "altTarget": [],
       "example": {
@@ -1759,7 +1973,8 @@
       "difficulty": 2,
       "pronunciation": "dauern",
       "altEnglish": [
-        "to last"
+        "to last",
+        "to continue"
       ],
       "altTarget": [],
       "example": {
@@ -1775,7 +1990,9 @@
       "difficulty": 2,
       "pronunciation": "trainieren",
       "altEnglish": [
-        "to work out"
+        "to work out",
+        "to practise",
+        "to exercise"
       ],
       "altTarget": [],
       "example": {
@@ -1790,7 +2007,9 @@
       "english": "to dance",
       "difficulty": 2,
       "pronunciation": "tanzen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to go dancing"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wollen wir tanzen?",
@@ -1804,7 +2023,9 @@
       "english": "to sing",
       "difficulty": 2,
       "pronunciation": "singen",
-      "altEnglish": [],
+      "altEnglish": [
+        "to chant"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Kinder singen ein Lied.",
@@ -1820,7 +2041,9 @@
       "pronunciation": "stimmen",
       "altEnglish": [
         "to be correct",
-        "to be true"
+        "to be true",
+        "to agree",
+        "to tune"
       ],
       "altTarget": [],
       "example": {
@@ -1837,7 +2060,9 @@
       "pronunciation": "weggehen",
       "altEnglish": [
         "depart",
-        "to leave"
+        "to leave",
+        "to depart",
+        "to quit"
       ],
       "altTarget": [
         "verlassen"
@@ -1855,7 +2080,8 @@
       "difficulty": 2,
       "pronunciation": "mitkommen",
       "altEnglish": [
-        "to come with"
+        "to come with",
+        "to keep up"
       ],
       "altTarget": [],
       "example": {
@@ -1974,7 +2200,9 @@
       "english": "you (plural)",
       "difficulty": 2,
       "pronunciation": "ihr",
-      "altEnglish": [],
+      "altEnglish": [
+        "you all"
+      ],
       "altTarget": [],
       "example": {
         "de": "Kommt ihr zur Party?",
@@ -2093,7 +2321,9 @@
       "difficulty": 1,
       "pronunciation": "ja",
       "altEnglish": [
-        "yeah"
+        "yeah",
+        "yep",
+        "sure"
       ],
       "altTarget": [],
       "example": {
@@ -2108,7 +2338,9 @@
       "english": "no (answer)",
       "difficulty": 1,
       "pronunciation": "nein",
-      "altEnglish": [],
+      "altEnglish": [
+        "nope"
+      ],
       "altTarget": [],
       "example": {
         "de": "Nein, danke, ich bin satt.",
@@ -2122,7 +2354,10 @@
       "english": "please",
       "difficulty": 1,
       "pronunciation": "bitte",
-      "altEnglish": [],
+      "altEnglish": [
+        "you're welcome",
+        "here you are"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ein Kaffee, bitte.",
@@ -2137,7 +2372,8 @@
       "difficulty": 1,
       "pronunciation": "danke",
       "altEnglish": [
-        "thanks"
+        "thanks",
+        "cheers"
       ],
       "altTarget": [],
       "example": {
@@ -2153,7 +2389,8 @@
       "difficulty": 1,
       "pronunciation": "hallo",
       "altEnglish": [
-        "hi"
+        "hi",
+        "hey"
       ],
       "altTarget": [
         "servus"
@@ -2172,7 +2409,8 @@
       "pronunciation": "servus",
       "altEnglish": [
         "bye",
-        "hello"
+        "hello",
+        "cheers"
       ],
       "altTarget": [
         "hallo"
@@ -2190,7 +2428,9 @@
       "difficulty": 1,
       "pronunciation": "tschüss",
       "altEnglish": [
-        "goodbye"
+        "goodbye",
+        "see you",
+        "cheers"
       ],
       "altTarget": [
         "servus"
@@ -2207,7 +2447,9 @@
       "english": "and",
       "difficulty": 1,
       "pronunciation": "und",
-      "altEnglish": [],
+      "altEnglish": [
+        "plus"
+      ],
       "altTarget": [],
       "example": {
         "de": "Brot und Butter, bitte.",
@@ -2221,7 +2463,9 @@
       "english": "or",
       "difficulty": 1,
       "pronunciation": "oder",
-      "altEnglish": [],
+      "altEnglish": [
+        "otherwise"
+      ],
       "altTarget": [],
       "example": {
         "de": "Tee oder Kaffee?",
@@ -2235,7 +2479,9 @@
       "english": "but",
       "difficulty": 1,
       "pronunciation": "aber",
-      "altEnglish": [],
+      "altEnglish": [
+        "however"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich möchte gehen, aber es regnet.",
@@ -2249,7 +2495,9 @@
       "english": "because",
       "difficulty": 2,
       "pronunciation": "denn",
-      "altEnglish": [],
+      "altEnglish": [
+        "since"
+      ],
       "altTarget": [
         "weil"
       ],
@@ -2265,7 +2513,9 @@
       "english": "because",
       "difficulty": 1,
       "pronunciation": "weil",
-      "altEnglish": [],
+      "altEnglish": [
+        "as"
+      ],
       "altTarget": [
         "denn"
       ],
@@ -2281,7 +2531,9 @@
       "english": "that",
       "difficulty": 2,
       "pronunciation": "dass",
-      "altEnglish": [],
+      "altEnglish": [
+        "so that"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich weiß, dass er kommt.",
@@ -2296,7 +2548,8 @@
       "difficulty": 1,
       "pronunciation": "wenn",
       "altEnglish": [
-        "when"
+        "when",
+        "whenever"
       ],
       "altTarget": [],
       "example": {
@@ -2311,7 +2564,9 @@
       "english": "than",
       "difficulty": 2,
       "pronunciation": "als",
-      "altEnglish": [],
+      "altEnglish": [
+        "when"
+      ],
       "altTarget": [],
       "example": {
         "de": "Er ist größer als ich.",
@@ -2326,7 +2581,8 @@
       "difficulty": 1,
       "pronunciation": "auch",
       "altEnglish": [
-        "too"
+        "too",
+        "as well"
       ],
       "altTarget": [],
       "example": {
@@ -2342,7 +2598,9 @@
       "difficulty": 1,
       "pronunciation": "noch",
       "altEnglish": [
-        "yet"
+        "yet",
+        "even",
+        "more"
       ],
       "altTarget": [],
       "example": {
@@ -2358,7 +2616,8 @@
       "difficulty": 1,
       "pronunciation": "nur",
       "altEnglish": [
-        "just"
+        "just",
+        "merely"
       ],
       "altTarget": [],
       "example": {
@@ -2373,7 +2632,10 @@
       "english": "already",
       "difficulty": 1,
       "pronunciation": "schon",
-      "altEnglish": [],
+      "altEnglish": [
+        "yet",
+        "before"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich bin schon fertig.",
@@ -2387,7 +2649,9 @@
       "english": "very",
       "difficulty": 1,
       "pronunciation": "sehr",
-      "altEnglish": [],
+      "altEnglish": [
+        "really"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das ist sehr gut.",
@@ -2434,7 +2698,9 @@
       "english": "nothing",
       "difficulty": 1,
       "pronunciation": "nichts",
-      "altEnglish": [],
+      "altEnglish": [
+        "not anything"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe nichts gesehen.",
@@ -2448,7 +2714,9 @@
       "english": "everything",
       "difficulty": 1,
       "pronunciation": "alles",
-      "altEnglish": [],
+      "altEnglish": [
+        "all"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe alles verstanden.",
@@ -2463,7 +2731,8 @@
       "difficulty": 1,
       "pronunciation": "etwas",
       "altEnglish": [
-        "some"
+        "some",
+        "anything"
       ],
       "altTarget": [],
       "example": {
@@ -2480,7 +2749,8 @@
       "pronunciation": "viel",
       "altEnglish": [
         "much",
-        "lots"
+        "lots",
+        "many"
       ],
       "altTarget": [],
       "example": {
@@ -2512,7 +2782,9 @@
       "english": "more",
       "difficulty": 1,
       "pronunciation": "mehr",
-      "altEnglish": [],
+      "altEnglish": [
+        "plus"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich möchte mehr Wasser.",
@@ -2526,7 +2798,9 @@
       "english": "always",
       "difficulty": 1,
       "pronunciation": "immer",
-      "altEnglish": [],
+      "altEnglish": [
+        "forever"
+      ],
       "altTarget": [],
       "example": {
         "de": "Er kommt immer pünktlich.",
@@ -2540,7 +2814,9 @@
       "english": "never",
       "difficulty": 1,
       "pronunciation": "nie",
-      "altEnglish": [],
+      "altEnglish": [
+        "not ever"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich war nie in Spanien.",
@@ -2555,7 +2831,8 @@
       "difficulty": 1,
       "pronunciation": "oft",
       "altEnglish": [
-        "frequently"
+        "frequently",
+        "many times"
       ],
       "altTarget": [],
       "example": {
@@ -2571,7 +2848,8 @@
       "difficulty": 1,
       "pronunciation": "manchmal",
       "altEnglish": [
-        "occasionally"
+        "occasionally",
+        "at times"
       ],
       "altTarget": [],
       "example": {
@@ -2586,7 +2864,9 @@
       "english": "now",
       "difficulty": 1,
       "pronunciation": "jetzt",
-      "altEnglish": [],
+      "altEnglish": [
+        "at present"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich komme jetzt.",
@@ -2600,7 +2880,9 @@
       "english": "today",
       "difficulty": 1,
       "pronunciation": "heute",
-      "altEnglish": [],
+      "altEnglish": [
+        "this day"
+      ],
       "altTarget": [],
       "example": {
         "de": "Heute ist Montag.",
@@ -2642,7 +2924,9 @@
       "english": "here",
       "difficulty": 1,
       "pronunciation": "hier",
-      "altEnglish": [],
+      "altEnglish": [
+        "in this place"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir sind hier.",
@@ -2656,7 +2940,9 @@
       "english": "over there",
       "difficulty": 2,
       "pronunciation": "dort",
-      "altEnglish": [],
+      "altEnglish": [
+        "yonder"
+      ],
       "altTarget": [
         "da"
       ],
@@ -2673,7 +2959,8 @@
       "difficulty": 1,
       "pronunciation": "da",
       "altEnglish": [
-        "then"
+        "then",
+        "since"
       ],
       "altTarget": [
         "dort"
@@ -2690,7 +2977,9 @@
       "english": "where",
       "difficulty": 1,
       "pronunciation": "wo",
-      "altEnglish": [],
+      "altEnglish": [
+        "in which"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wo wohnst du?",
@@ -2705,7 +2994,8 @@
       "difficulty": 1,
       "pronunciation": "wie",
       "altEnglish": [
-        "like"
+        "like",
+        "as"
       ],
       "altTarget": [],
       "example": {
@@ -2734,7 +3024,9 @@
       "english": "who",
       "difficulty": 1,
       "pronunciation": "wer",
-      "altEnglish": [],
+      "altEnglish": [
+        "whom"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wer ist da?",
@@ -2748,7 +3040,9 @@
       "english": "when (question)",
       "difficulty": 1,
       "pronunciation": "wann",
-      "altEnglish": [],
+      "altEnglish": [
+        "what time"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wann beginnt der Film?",
@@ -2807,7 +3101,9 @@
       "english": "without",
       "difficulty": 1,
       "pronunciation": "ohne",
-      "altEnglish": [],
+      "altEnglish": [
+        "lacking"
+      ],
       "altTarget": [],
       "example": {
         "de": "Kaffee ohne Zucker, bitte.",
@@ -2901,7 +3197,8 @@
       "difficulty": 1,
       "pronunciation": "in",
       "altEnglish": [
-        "into"
+        "into",
+        "inside"
       ],
       "altTarget": [],
       "example": {
@@ -2917,7 +3214,8 @@
       "difficulty": 1,
       "pronunciation": "aus",
       "altEnglish": [
-        "from"
+        "from",
+        "made of"
       ],
       "altTarget": [],
       "example": {
@@ -2950,7 +3248,8 @@
       "pronunciation": "vor",
       "altEnglish": [
         "in front of",
-        "ago"
+        "ago",
+        "earlier"
       ],
       "altTarget": [],
       "example": {
@@ -2966,7 +3265,8 @@
       "difficulty": 2,
       "pronunciation": "über",
       "altEnglish": [
-        "about"
+        "about",
+        "above"
       ],
       "altTarget": [],
       "example": {
@@ -2982,7 +3282,9 @@
       "difficulty": 2,
       "pronunciation": "unter",
       "altEnglish": [
-        "beneath"
+        "beneath",
+        "below",
+        "among"
       ],
       "altTarget": [],
       "example": {
@@ -3013,7 +3315,9 @@
       "english": "between",
       "difficulty": 2,
       "pronunciation": "zwischen",
-      "altEnglish": [],
+      "altEnglish": [
+        "among"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Schule liegt zwischen zwei Parks.",
@@ -3027,7 +3331,9 @@
       "english": "behind",
       "difficulty": 2,
       "pronunciation": "hinter",
-      "altEnglish": [],
+      "altEnglish": [
+        "after"
+      ],
       "altTarget": [],
       "example": {
         "de": "Hinter dem Haus ist ein Garten.",
@@ -3042,7 +3348,9 @@
       "difficulty": 1,
       "pronunciation": "bis",
       "altEnglish": [
-        "till"
+        "till",
+        "up to",
+        "as far as"
       ],
       "altTarget": [],
       "example": {
@@ -3088,7 +3396,8 @@
       "difficulty": 2,
       "pronunciation": "während",
       "altEnglish": [
-        "while"
+        "while",
+        "whilst"
       ],
       "altTarget": [],
       "example": {
@@ -3104,7 +3413,8 @@
       "difficulty": 2,
       "pronunciation": "wegen",
       "altEnglish": [
-        "due to"
+        "due to",
+        "on account of"
       ],
       "altTarget": [],
       "example": {
@@ -3136,7 +3446,8 @@
       "difficulty": 1,
       "pronunciation": "um",
       "altEnglish": [
-        "around"
+        "around",
+        "about"
       ],
       "altTarget": [],
       "example": {
@@ -3151,7 +3462,9 @@
       "english": "back",
       "difficulty": 2,
       "pronunciation": "zurück",
-      "altEnglish": [],
+      "altEnglish": [
+        "returned"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich bin gleich zurück.",
@@ -3166,7 +3479,8 @@
       "difficulty": 2,
       "pronunciation": "vielleicht",
       "altEnglish": [
-        "perhaps"
+        "perhaps",
+        "possibly"
       ],
       "altTarget": [],
       "example": {
@@ -3182,7 +3496,8 @@
       "difficulty": 2,
       "pronunciation": "wirklich",
       "altEnglish": [
-        "truly"
+        "truly",
+        "actually"
       ],
       "altTarget": [
         "eigentlich"
@@ -3199,7 +3514,9 @@
       "english": "actually",
       "difficulty": 2,
       "pronunciation": "eigentlich",
-      "altEnglish": [],
+      "altEnglish": [
+        "in fact"
+      ],
       "altTarget": [
         "wirklich"
       ],
@@ -3217,7 +3534,8 @@
       "pronunciation": "natürlich",
       "altEnglish": [
         "naturally",
-        "sure"
+        "sure",
+        "obviously"
       ],
       "altTarget": [],
       "example": {
@@ -3233,7 +3551,8 @@
       "difficulty": 2,
       "pronunciation": "leider",
       "altEnglish": [
-        "sadly"
+        "sadly",
+        "regrettably"
       ],
       "altTarget": [],
       "example": {
@@ -3249,7 +3568,9 @@
       "difficulty": 2,
       "pronunciation": "also",
       "altEnglish": [
-        "therefore"
+        "therefore",
+        "thus",
+        "well"
       ],
       "altTarget": [
         "deshalb"
@@ -3281,7 +3602,8 @@
       "difficulty": 2,
       "pronunciation": "danach",
       "altEnglish": [
-        "later"
+        "later",
+        "after that"
       ],
       "altTarget": [],
       "example": {
@@ -3316,7 +3638,8 @@
       "altEnglish": [
         "right away",
         "same",
-        "soon"
+        "soon",
+        "immediately"
       ],
       "altTarget": [],
       "example": {
@@ -3332,7 +3655,8 @@
       "difficulty": 2,
       "pronunciation": "selten",
       "altEnglish": [
-        "seldom"
+        "seldom",
+        "infrequently"
       ],
       "altTarget": [],
       "example": {
@@ -3348,7 +3672,8 @@
       "difficulty": 2,
       "pronunciation": "deshalb",
       "altEnglish": [
-        "so"
+        "so",
+        "that's why"
       ],
       "altTarget": [
         "also"
@@ -3365,7 +3690,9 @@
       "english": "together",
       "difficulty": 2,
       "pronunciation": "zusammen",
-      "altEnglish": [],
+      "altEnglish": [
+        "jointly"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir kochen zusammen.",
@@ -3379,7 +3706,9 @@
       "english": "alone",
       "difficulty": 2,
       "pronunciation": "allein",
-      "altEnglish": [],
+      "altEnglish": [
+        "on one's own"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich wohne allein.",
@@ -3395,7 +3724,8 @@
       "pronunciation": "alle",
       "altEnglish": [
         "all",
-        "everybody"
+        "everybody",
+        "all of them"
       ],
       "altTarget": [],
       "example": {
@@ -3410,7 +3740,9 @@
       "english": "both",
       "difficulty": 2,
       "pronunciation": "beide",
-      "altEnglish": [],
+      "altEnglish": [
+        "the two"
+      ],
       "altTarget": [],
       "example": {
         "de": "Beide Kinder sind müde.",
@@ -3426,7 +3758,8 @@
       "pronunciation": "ganz",
       "altEnglish": [
         "whole",
-        "rather"
+        "rather",
+        "completely"
       ],
       "altTarget": [],
       "example": {
@@ -3458,7 +3791,8 @@
       "difficulty": 1,
       "pronunciation": "wieder",
       "altEnglish": [
-        "once more"
+        "once more",
+        "anew"
       ],
       "altTarget": [],
       "example": {
@@ -3474,7 +3808,8 @@
       "difficulty": 1,
       "pronunciation": "null",
       "altEnglish": [
-        "nought"
+        "nought",
+        "nil"
       ],
       "altTarget": [],
       "example": {
@@ -3713,7 +4048,9 @@
       "english": "hundred",
       "difficulty": 2,
       "pronunciation": "hundert",
-      "altEnglish": [],
+      "altEnglish": [
+        "one hundred"
+      ],
       "altTarget": [],
       "example": {
         "de": "Hier gibt es hundert Bäume.",
@@ -3727,7 +4064,9 @@
       "english": "thousand",
       "difficulty": 2,
       "pronunciation": "tausend",
-      "altEnglish": [],
+      "altEnglish": [
+        "one thousand"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Stadt hat tausend Einwohner.",
@@ -3741,7 +4080,9 @@
       "english": "half",
       "difficulty": 3,
       "pronunciation": "die Hälfte",
-      "altEnglish": [],
+      "altEnglish": [
+        "the half"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich esse die Hälfte der Pizza.",
@@ -3755,7 +4096,9 @@
       "english": "day",
       "difficulty": 1,
       "pronunciation": "der Tag",
-      "altEnglish": [],
+      "altEnglish": [
+        "daytime"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ein Tag hat vierundzwanzig Stunden.",
@@ -3769,7 +4112,9 @@
       "english": "week",
       "difficulty": 1,
       "pronunciation": "die Woche",
-      "altEnglish": [],
+      "altEnglish": [
+        "a week"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich arbeite diese Woche viel.",
@@ -3783,7 +4128,9 @@
       "english": "month",
       "difficulty": 1,
       "pronunciation": "der Monat",
-      "altEnglish": [],
+      "altEnglish": [
+        "a month"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Urlaub ist im nächsten Monat.",
@@ -3797,7 +4144,9 @@
       "english": "year",
       "difficulty": 1,
       "pronunciation": "das Jahr",
-      "altEnglish": [],
+      "altEnglish": [
+        "a year"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das neue Jahr beginnt im Jänner.",
@@ -3811,7 +4160,9 @@
       "english": "time",
       "difficulty": 1,
       "pronunciation": "die Zeit",
-      "altEnglish": [],
+      "altEnglish": [
+        "period"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe keine Zeit.",
@@ -3825,7 +4176,9 @@
       "english": "hour",
       "difficulty": 1,
       "pronunciation": "die Stunde",
-      "altEnglish": [],
+      "altEnglish": [
+        "class"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Film dauert zwei Stunden.",
@@ -3840,7 +4193,8 @@
       "difficulty": 1,
       "pronunciation": "die Minute",
       "altEnglish": [
-        "min"
+        "min",
+        "moment"
       ],
       "altTarget": [],
       "example": {
@@ -3856,7 +4210,9 @@
       "difficulty": 2,
       "pronunciation": "die Uhr",
       "altEnglish": [
-        "o'clock"
+        "o'clock",
+        "watch",
+        "timepiece"
       ],
       "altTarget": [],
       "example": {
@@ -3871,7 +4227,9 @@
       "english": "morning",
       "difficulty": 1,
       "pronunciation": "der Morgen",
-      "altEnglish": [],
+      "altEnglish": [
+        "the morning"
+      ],
       "altTarget": [],
       "example": {
         "de": "Am Morgen trinke ich Kaffee.",
@@ -3886,7 +4244,8 @@
       "difficulty": 3,
       "pronunciation": "der Vormittag",
       "altEnglish": [
-        "late morning"
+        "late morning",
+        "before noon"
       ],
       "altTarget": [],
       "example": {
@@ -3902,7 +4261,8 @@
       "difficulty": 2,
       "pronunciation": "der Mittag",
       "altEnglish": [
-        "midday"
+        "midday",
+        "lunchtime"
       ],
       "altTarget": [],
       "example": {
@@ -3917,7 +4277,9 @@
       "english": "afternoon",
       "difficulty": 2,
       "pronunciation": "der Nachmittag",
-      "altEnglish": [],
+      "altEnglish": [
+        "the afternoon"
+      ],
       "altTarget": [],
       "example": {
         "de": "Am Nachmittag gehen wir spazieren.",
@@ -3931,7 +4293,9 @@
       "english": "evening",
       "difficulty": 1,
       "pronunciation": "der Abend",
-      "altEnglish": [],
+      "altEnglish": [
+        "night"
+      ],
       "altTarget": [],
       "example": {
         "de": "Am Abend lese ich.",
@@ -3945,7 +4309,9 @@
       "english": "night",
       "difficulty": 1,
       "pronunciation": "die Nacht",
-      "altEnglish": [],
+      "altEnglish": [
+        "overnight"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Nacht war kurz.",
@@ -3959,7 +4325,9 @@
       "english": "weekend",
       "difficulty": 1,
       "pronunciation": "das Wochenende",
-      "altEnglish": [],
+      "altEnglish": [
+        "the weekend"
+      ],
       "altTarget": [],
       "example": {
         "de": "Am Wochenende bleibe ich zu Hause.",
@@ -4241,7 +4609,9 @@
       "english": "date",
       "difficulty": 2,
       "pronunciation": "das Datum",
-      "altEnglish": [],
+      "altEnglish": [
+        "day"
+      ],
       "altTarget": [],
       "example": {
         "de": "Welches Datum haben wir heute?",
@@ -4255,7 +4625,9 @@
       "english": "calendar",
       "difficulty": 2,
       "pronunciation": "der Kalender",
-      "altEnglish": [],
+      "altEnglish": [
+        "diary"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich schreibe den Termin in den Kalender.",
@@ -4270,7 +4642,8 @@
       "difficulty": 3,
       "pronunciation": "der Feiertag",
       "altEnglish": [
-        "bank holiday"
+        "bank holiday",
+        "holiday"
       ],
       "altTarget": [],
       "example": {
@@ -4285,7 +4658,9 @@
       "english": "past",
       "difficulty": 3,
       "pronunciation": "die Vergangenheit",
-      "altEnglish": [],
+      "altEnglish": [
+        "history"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Vergangenheit ist vorbei.",
@@ -4313,7 +4688,9 @@
       "english": "time (occasion)",
       "difficulty": 2,
       "pronunciation": "das Mal",
-      "altEnglish": [],
+      "altEnglish": [
+        "occasion"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das war das erste Mal.",
@@ -4327,7 +4704,9 @@
       "english": "weather",
       "difficulty": 1,
       "pronunciation": "das Wetter",
-      "altEnglish": [],
+      "altEnglish": [
+        "climate"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Wetter ist heute schön.",
@@ -4342,7 +4721,8 @@
       "difficulty": 1,
       "pronunciation": "die Sonne",
       "altEnglish": [
-        "sunshine"
+        "sunshine",
+        "sunlight"
       ],
       "altTarget": [],
       "example": {
@@ -4357,7 +4737,9 @@
       "english": "rain",
       "difficulty": 1,
       "pronunciation": "der Regen",
-      "altEnglish": [],
+      "altEnglish": [
+        "rainfall"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Regen hört bald auf.",
@@ -4371,7 +4753,9 @@
       "english": "snow",
       "difficulty": 1,
       "pronunciation": "der Schnee",
-      "altEnglish": [],
+      "altEnglish": [
+        "snowfall"
+      ],
       "altTarget": [],
       "example": {
         "de": "Im Winter liegt viel Schnee.",
@@ -4385,7 +4769,9 @@
       "english": "wind",
       "difficulty": 1,
       "pronunciation": "der Wind",
-      "altEnglish": [],
+      "altEnglish": [
+        "breeze"
+      ],
       "altTarget": [],
       "example": {
         "de": "Es ist sehr windig.",
@@ -4416,7 +4802,8 @@
       "difficulty": 3,
       "pronunciation": "der Nebel",
       "altEnglish": [
-        "mist"
+        "mist",
+        "haze"
       ],
       "altTarget": [],
       "example": {
@@ -4431,7 +4818,9 @@
       "english": "temperature",
       "difficulty": 2,
       "pronunciation": "die Temperatur",
-      "altEnglish": [],
+      "altEnglish": [
+        "fever"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Temperatur steigt heute.",
@@ -4445,7 +4834,9 @@
       "english": "frost",
       "difficulty": 3,
       "pronunciation": "der Frost",
-      "altEnglish": [],
+      "altEnglish": [
+        "hoarfrost"
+      ],
       "altTarget": [],
       "example": {
         "de": "Nachts gibt es Frost.",
@@ -4460,7 +4851,8 @@
       "difficulty": 3,
       "pronunciation": "die Hitze",
       "altEnglish": [
-        "warmth"
+        "warmth",
+        "hot weather"
       ],
       "altTarget": [],
       "example": {
@@ -4476,7 +4868,8 @@
       "difficulty": 3,
       "pronunciation": "die Kälte",
       "altEnglish": [
-        "coldness"
+        "coldness",
+        "chill"
       ],
       "altTarget": [],
       "example": {
@@ -4491,7 +4884,9 @@
       "english": "thunderstorm",
       "difficulty": 3,
       "pronunciation": "das Gewitter",
-      "altEnglish": [],
+      "altEnglish": [
+        "thunder"
+      ],
       "altTarget": [],
       "example": {
         "de": "Am Abend gibt es ein Gewitter.",
@@ -4505,7 +4900,9 @@
       "english": "storm",
       "difficulty": 3,
       "pronunciation": "der Sturm",
-      "altEnglish": [],
+      "altEnglish": [
+        "gale"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Sturm hat Bäume umgeworfen.",
@@ -4519,7 +4916,9 @@
       "english": "moon",
       "difficulty": 2,
       "pronunciation": "der Mond",
-      "altEnglish": [],
+      "altEnglish": [
+        "moonlight"
+      ],
       "altTarget": [],
       "example": {
         "de": "Heute scheint der Mond hell.",
@@ -4534,7 +4933,8 @@
       "difficulty": 3,
       "pronunciation": "der Stern",
       "altEnglish": [
-        "stars"
+        "stars",
+        "celebrity"
       ],
       "altTarget": [],
       "example": {
@@ -4549,7 +4949,9 @@
       "english": "sky",
       "difficulty": 2,
       "pronunciation": "der Himmel",
-      "altEnglish": [],
+      "altEnglish": [
+        "heaven"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Himmel ist blau.",
@@ -4564,7 +4966,9 @@
       "difficulty": 3,
       "pronunciation": "die Erde",
       "altEnglish": [
-        "ground"
+        "ground",
+        "land",
+        "soil"
       ],
       "altTarget": [],
       "example": {
@@ -4579,7 +4983,9 @@
       "english": "flower",
       "difficulty": 2,
       "pronunciation": "die Blume",
-      "altEnglish": [],
+      "altEnglish": [
+        "bloom"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Blume riecht gut.",
@@ -4609,7 +5015,9 @@
       "english": "plant",
       "difficulty": 2,
       "pronunciation": "die Pflanze",
-      "altEnglish": [],
+      "altEnglish": [
+        "factory"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich gieße die Pflanze jeden Tag.",
@@ -4624,7 +5032,8 @@
       "difficulty": 2,
       "pronunciation": "das Gras",
       "altEnglish": [
-        "lawn"
+        "lawn",
+        "herb"
       ],
       "altTarget": [],
       "example": {
@@ -4639,7 +5048,9 @@
       "english": "nature",
       "difficulty": 2,
       "pronunciation": "die Natur",
-      "altEnglish": [],
+      "altEnglish": [
+        "the natural world"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir lieben die Natur.",
@@ -4654,7 +5065,8 @@
       "difficulty": 2,
       "pronunciation": "der Wald",
       "altEnglish": [
-        "woods"
+        "woods",
+        "woodland"
       ],
       "altTarget": [],
       "example": {
@@ -4669,7 +5081,9 @@
       "english": "lake",
       "difficulty": 2,
       "pronunciation": "der See",
-      "altEnglish": [],
+      "altEnglish": [
+        "pond"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir schwimmen im See.",
@@ -4683,7 +5097,9 @@
       "english": "river",
       "difficulty": 2,
       "pronunciation": "der Fluss",
-      "altEnglish": [],
+      "altEnglish": [
+        "stream"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Fluss fließt durch die Stadt.",
@@ -4697,7 +5113,9 @@
       "english": "mountain",
       "difficulty": 2,
       "pronunciation": "der Berg",
-      "altEnglish": [],
+      "altEnglish": [
+        "hill"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Berg ist sehr hoch.",
@@ -4711,7 +5129,9 @@
       "english": "sea",
       "difficulty": 2,
       "pronunciation": "das Meer",
-      "altEnglish": [],
+      "altEnglish": [
+        "ocean"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich fahre ans Meer.",
@@ -4726,7 +5146,8 @@
       "difficulty": 2,
       "pronunciation": "der Strand",
       "altEnglish": [
-        "shore"
+        "shore",
+        "coast"
       ],
       "altTarget": [],
       "example": {
@@ -4742,7 +5163,8 @@
       "difficulty": 3,
       "pronunciation": "die Insel",
       "altEnglish": [
-        "isle"
+        "isle",
+        "islet"
       ],
       "altTarget": [],
       "example": {
@@ -4757,7 +5179,9 @@
       "english": "fire",
       "difficulty": 3,
       "pronunciation": "das Feuer",
-      "altEnglish": [],
+      "altEnglish": [
+        "blaze"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir machen ein Feuer.",
@@ -4772,7 +5196,8 @@
       "difficulty": 3,
       "pronunciation": "der Stein",
       "altEnglish": [
-        "rock"
+        "rock",
+        "pebble"
       ],
       "altTarget": [],
       "example": {
@@ -4787,7 +5212,9 @@
       "english": "air",
       "difficulty": 2,
       "pronunciation": "die Luft",
-      "altEnglish": [],
+      "altEnglish": [
+        "atmosphere"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Luft ist frisch.",
@@ -4801,7 +5228,9 @@
       "english": "family",
       "difficulty": 1,
       "pronunciation": "die Familie",
-      "altEnglish": [],
+      "altEnglish": [
+        "household"
+      ],
       "altTarget": [],
       "example": {
         "de": "Meine Familie wohnt in Graz.",
@@ -4871,7 +5300,8 @@
       "difficulty": 1,
       "pronunciation": "das Kind",
       "altEnglish": [
-        "kid"
+        "kid",
+        "youngster"
       ],
       "altTarget": [],
       "example": {
@@ -4886,7 +5316,9 @@
       "english": "son",
       "difficulty": 1,
       "pronunciation": "der Sohn",
-      "altEnglish": [],
+      "altEnglish": [
+        "child"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mein Sohn ist zehn Jahre alt.",
@@ -4900,7 +5332,9 @@
       "english": "daughter",
       "difficulty": 1,
       "pronunciation": "die Tochter",
-      "altEnglish": [],
+      "altEnglish": [
+        "child"
+      ],
       "altTarget": [],
       "example": {
         "de": "Unsere Tochter lernt Englisch.",
@@ -4914,7 +5348,9 @@
       "english": "brother",
       "difficulty": 1,
       "pronunciation": "der Bruder",
-      "altEnglish": [],
+      "altEnglish": [
+        "sibling"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mein Bruder wohnt in Wien.",
@@ -4928,7 +5364,9 @@
       "english": "sister",
       "difficulty": 1,
       "pronunciation": "die Schwester",
-      "altEnglish": [],
+      "altEnglish": [
+        "sibling"
+      ],
       "altTarget": [],
       "example": {
         "de": "Meine Schwester studiert.",
@@ -5054,7 +5492,8 @@
       "difficulty": 1,
       "pronunciation": "das Baby",
       "altEnglish": [
-        "infant"
+        "infant",
+        "toddler"
       ],
       "altTarget": [],
       "example": {
@@ -5109,7 +5548,9 @@
       "english": "grandson",
       "difficulty": 3,
       "pronunciation": "der Enkel",
-      "altEnglish": [],
+      "altEnglish": [
+        "grandchild"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mein Enkel ist fünf Jahre alt.",
@@ -5123,7 +5564,9 @@
       "english": "granddaughter",
       "difficulty": 3,
       "pronunciation": "die Enkelin",
-      "altEnglish": [],
+      "altEnglish": [
+        "grandchild"
+      ],
       "altTarget": [],
       "example": {
         "de": "Meine Enkelin malt gern.",
@@ -5137,7 +5580,9 @@
       "english": "cousin (male)",
       "difficulty": 2,
       "pronunciation": "der Cousin",
-      "altEnglish": [],
+      "altEnglish": [
+        "cousin"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mein Cousin wohnt in Linz.",
@@ -5151,7 +5596,9 @@
       "english": "cousin (female)",
       "difficulty": 2,
       "pronunciation": "die Cousine",
-      "altEnglish": [],
+      "altEnglish": [
+        "cousin"
+      ],
       "altTarget": [],
       "example": {
         "de": "Meine Cousine ist Ärztin.",
@@ -5194,7 +5641,8 @@
       "difficulty": 1,
       "pronunciation": "der Mann",
       "altEnglish": [
-        "husband"
+        "husband",
+        "gentleman"
       ],
       "altTarget": [],
       "example": {
@@ -5210,7 +5658,8 @@
       "difficulty": 1,
       "pronunciation": "die Frau",
       "altEnglish": [
-        "wife"
+        "wife",
+        "lady"
       ],
       "altTarget": [],
       "example": {
@@ -5226,7 +5675,8 @@
       "difficulty": 1,
       "pronunciation": "der Freund",
       "altEnglish": [
-        "boyfriend"
+        "boyfriend",
+        "mate"
       ],
       "altTarget": [],
       "example": {
@@ -5242,7 +5692,8 @@
       "difficulty": 1,
       "pronunciation": "die Freundin",
       "altEnglish": [
-        "girlfriend"
+        "girlfriend",
+        "pal"
       ],
       "altTarget": [],
       "example": {
@@ -5257,7 +5708,9 @@
       "english": "partner (male)",
       "difficulty": 2,
       "pronunciation": "der Partner",
-      "altEnglish": [],
+      "altEnglish": [
+        "companion"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mein Partner arbeitet im Büro.",
@@ -5271,7 +5724,9 @@
       "english": "partner (female)",
       "difficulty": 2,
       "pronunciation": "die Partnerin",
-      "altEnglish": [],
+      "altEnglish": [
+        "companion"
+      ],
       "altTarget": [],
       "example": {
         "de": "Meine Partnerin ist Lehrerin.",
@@ -5306,7 +5761,8 @@
       "pronunciation": "die Person",
       "altEnglish": [
         "human being",
-        "human"
+        "human",
+        "individual"
       ],
       "altTarget": [
         "der Mensch"
@@ -5323,7 +5779,9 @@
       "english": "boy",
       "difficulty": 1,
       "pronunciation": "der Junge",
-      "altEnglish": [],
+      "altEnglish": [
+        "lad"
+      ],
       "altTarget": [
         "der Bub"
       ],
@@ -5339,7 +5797,9 @@
       "english": "girl",
       "difficulty": 1,
       "pronunciation": "das Mädchen",
-      "altEnglish": [],
+      "altEnglish": [
+        "lass"
+      ],
       "altTarget": [
         "das Mädel"
       ],
@@ -5373,7 +5833,9 @@
       "english": "lady",
       "difficulty": 2,
       "pronunciation": "die Dame",
-      "altEnglish": [],
+      "altEnglish": [
+        "madam"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Dame dort hat einen Hut.",
@@ -5388,7 +5850,8 @@
       "difficulty": 2,
       "pronunciation": "der Nachbar",
       "altEnglish": [
-        "neighbor"
+        "neighbor",
+        "next-door neighbour"
       ],
       "altTarget": [],
       "example": {
@@ -5404,7 +5867,8 @@
       "difficulty": 2,
       "pronunciation": "die Nachbarin",
       "altEnglish": [
-        "neighbor"
+        "neighbor",
+        "next-door neighbour"
       ],
       "altTarget": [],
       "example": {
@@ -5420,7 +5884,8 @@
       "difficulty": 2,
       "pronunciation": "der Kollege",
       "altEnglish": [
-        "coworker"
+        "coworker",
+        "fellow"
       ],
       "altTarget": [],
       "example": {
@@ -5436,7 +5901,8 @@
       "difficulty": 2,
       "pronunciation": "die Kollegin",
       "altEnglish": [
-        "coworker"
+        "coworker",
+        "fellow"
       ],
       "altTarget": [],
       "example": {
@@ -5452,7 +5918,8 @@
       "difficulty": 2,
       "pronunciation": "der Chef",
       "altEnglish": [
-        "manager"
+        "manager",
+        "head"
       ],
       "altTarget": [],
       "example": {
@@ -5468,7 +5935,8 @@
       "difficulty": 2,
       "pronunciation": "die Chefin",
       "altEnglish": [
-        "manager"
+        "manager",
+        "chief"
       ],
       "altTarget": [],
       "example": {
@@ -5483,7 +5951,9 @@
       "english": "teacher (male)",
       "difficulty": 1,
       "pronunciation": "der Lehrer",
-      "altEnglish": [],
+      "altEnglish": [
+        "instructor"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Lehrer erklärt die Regel.",
@@ -5497,7 +5967,9 @@
       "english": "teacher (female)",
       "difficulty": 1,
       "pronunciation": "die Lehrerin",
-      "altEnglish": [],
+      "altEnglish": [
+        "instructor"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Lehrerin ist sehr geduldig.",
@@ -5511,7 +5983,9 @@
       "english": "pupil (male, school)",
       "difficulty": 1,
       "pronunciation": "der Schüler",
-      "altEnglish": [],
+      "altEnglish": [
+        "schoolchild"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Schüler schreibt einen Test.",
@@ -5525,7 +5999,9 @@
       "english": "pupil (female, school)",
       "difficulty": 1,
       "pronunciation": "die Schülerin",
-      "altEnglish": [],
+      "altEnglish": [
+        "schoolchild"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Schülerin lernt Latein.",
@@ -5539,7 +6015,9 @@
       "english": "student (male, university)",
       "difficulty": 2,
       "pronunciation": "der Student",
-      "altEnglish": [],
+      "altEnglish": [
+        "undergraduate"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Student wohnt im Heim.",
@@ -5553,7 +6031,9 @@
       "english": "student (female, university)",
       "difficulty": 2,
       "pronunciation": "die Studentin",
-      "altEnglish": [],
+      "altEnglish": [
+        "undergraduate"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Studentin schreibt ihre Arbeit.",
@@ -5568,7 +6048,8 @@
       "difficulty": 1,
       "pronunciation": "der Arzt",
       "altEnglish": [
-        "physician"
+        "physician",
+        "medic"
       ],
       "altTarget": [],
       "example": {
@@ -5584,7 +6065,8 @@
       "difficulty": 1,
       "pronunciation": "die Ärztin",
       "altEnglish": [
-        "physician"
+        "physician",
+        "medic"
       ],
       "altTarget": [],
       "example": {
@@ -5601,7 +6083,9 @@
       "pronunciation": "der Verkäufer",
       "altEnglish": [
         "shop assistant",
-        "sales assistant"
+        "sales assistant",
+        "seller",
+        "vendor"
       ],
       "altTarget": [],
       "example": {
@@ -5618,7 +6102,9 @@
       "pronunciation": "die Verkäuferin",
       "altEnglish": [
         "shop assistant",
-        "sales assistant"
+        "sales assistant",
+        "seller",
+        "vendor"
       ],
       "altTarget": [],
       "example": {
@@ -5649,7 +6135,9 @@
       "english": "waitress",
       "difficulty": 2,
       "pronunciation": "die Kellnerin",
-      "altEnglish": [],
+      "altEnglish": [
+        "server"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Kellnerin fragt nach dem Wein.",
@@ -5665,7 +6153,8 @@
       "pronunciation": "der Polizist",
       "altEnglish": [
         "policeman",
-        "cop"
+        "cop",
+        "officer"
       ],
       "altTarget": [],
       "example": {
@@ -5682,7 +6171,8 @@
       "pronunciation": "die Polizistin",
       "altEnglish": [
         "policewoman",
-        "cop"
+        "cop",
+        "officer"
       ],
       "altTarget": [],
       "example": {
@@ -5697,7 +6187,9 @@
       "english": "driver (male)",
       "difficulty": 2,
       "pronunciation": "der Fahrer",
-      "altEnglish": [],
+      "altEnglish": [
+        "chauffeur"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Fahrer wartet vor dem Bahnhof.",
@@ -5711,7 +6203,9 @@
       "english": "driver (female)",
       "difficulty": 3,
       "pronunciation": "die Fahrerin",
-      "altEnglish": [],
+      "altEnglish": [
+        "chauffeur"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Fahrerin fährt den Bus.",
@@ -5726,7 +6220,8 @@
       "difficulty": 2,
       "pronunciation": "der Gast",
       "altEnglish": [
-        "visitor"
+        "visitor",
+        "customer"
       ],
       "altTarget": [],
       "example": {
@@ -5741,7 +6236,9 @@
       "english": "name",
       "difficulty": 1,
       "pronunciation": "der Name",
-      "altEnglish": [],
+      "altEnglish": [
+        "title"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wie ist dein Name?",
@@ -5755,7 +6252,9 @@
       "english": "people",
       "difficulty": 1,
       "pronunciation": "die Leute",
-      "altEnglish": [],
+      "altEnglish": [
+        "folks"
+      ],
       "altTarget": [],
       "example": {
         "de": "Viele Leute warten hier.",
@@ -5770,7 +6269,8 @@
       "difficulty": 2,
       "pronunciation": "der Mitarbeiter",
       "altEnglish": [
-        "worker"
+        "worker",
+        "staff member"
       ],
       "altTarget": [],
       "example": {
@@ -5786,7 +6286,8 @@
       "difficulty": 3,
       "pronunciation": "die Mitarbeiterin",
       "altEnglish": [
-        "worker"
+        "worker",
+        "staff member"
       ],
       "altTarget": [],
       "example": {
@@ -5802,7 +6303,8 @@
       "difficulty": 2,
       "pronunciation": "der Kunde",
       "altEnglish": [
-        "client"
+        "client",
+        "buyer"
       ],
       "altTarget": [],
       "example": {
@@ -5818,7 +6320,8 @@
       "difficulty": 2,
       "pronunciation": "die Kundin",
       "altEnglish": [
-        "client"
+        "client",
+        "buyer"
       ],
       "altTarget": [],
       "example": {
@@ -5833,7 +6336,9 @@
       "english": "birthday",
       "difficulty": 2,
       "pronunciation": "der Geburtstag",
-      "altEnglish": [],
+      "altEnglish": [
+        "anniversary"
+      ],
       "altTarget": [],
       "example": {
         "de": "Heute habe ich Geburtstag!",
@@ -5848,7 +6353,8 @@
       "difficulty": 3,
       "pronunciation": "der Vorname",
       "altEnglish": [
-        "given name"
+        "given name",
+        "forename"
       ],
       "altTarget": [],
       "example": {
@@ -5865,7 +6371,8 @@
       "pronunciation": "der Nachname",
       "altEnglish": [
         "last name",
-        "family name"
+        "family name",
+        "nickname"
       ],
       "altTarget": [],
       "example": {
@@ -5880,7 +6387,9 @@
       "english": "head",
       "difficulty": 1,
       "pronunciation": "der Kopf",
-      "altEnglish": [],
+      "altEnglish": [
+        "mind"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe Kopfweh, mein Kopf tut weh.",
@@ -5894,7 +6403,9 @@
       "english": "eye",
       "difficulty": 1,
       "pronunciation": "das Auge",
-      "altEnglish": [],
+      "altEnglish": [
+        "eyes"
+      ],
       "altTarget": [],
       "example": {
         "de": "Sie hat blaue Augen.",
@@ -5908,7 +6419,9 @@
       "english": "ear",
       "difficulty": 1,
       "pronunciation": "das Ohr",
-      "altEnglish": [],
+      "altEnglish": [
+        "ears"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich höre mit dem Ohr.",
@@ -5936,7 +6449,9 @@
       "english": "mouth",
       "difficulty": 1,
       "pronunciation": "der Mund",
-      "altEnglish": [],
+      "altEnglish": [
+        "lips"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mach bitte den Mund auf.",
@@ -5982,7 +6497,9 @@
       "english": "hand",
       "difficulty": 1,
       "pronunciation": "die Hand",
-      "altEnglish": [],
+      "altEnglish": [
+        "hands"
+      ],
       "altTarget": [],
       "example": {
         "de": "Gib mir deine Hand.",
@@ -6010,7 +6527,9 @@
       "english": "arm",
       "difficulty": 1,
       "pronunciation": "der Arm",
-      "altEnglish": [],
+      "altEnglish": [
+        "arms"
+      ],
       "altTarget": [],
       "example": {
         "de": "Er hat den Arm gebrochen.",
@@ -6056,7 +6575,9 @@
       "english": "knee",
       "difficulty": 2,
       "pronunciation": "das Knie",
-      "altEnglish": [],
+      "altEnglish": [
+        "knees"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe mir das Knie verletzt.",
@@ -6070,7 +6591,9 @@
       "english": "back (body)",
       "difficulty": 1,
       "pronunciation": "der Rücken",
-      "altEnglish": [],
+      "altEnglish": [
+        "spine"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mein Rücken tut weh.",
@@ -6086,7 +6609,8 @@
       "pronunciation": "der Bauch",
       "altEnglish": [
         "tummy",
-        "stomach"
+        "stomach",
+        "paunch"
       ],
       "altTarget": [],
       "example": {
@@ -6101,7 +6625,9 @@
       "english": "chest",
       "difficulty": 2,
       "pronunciation": "die Brust",
-      "altEnglish": [],
+      "altEnglish": [
+        "breast"
+      ],
       "altTarget": [],
       "example": {
         "de": "Er hat Schmerzen in der Brust.",
@@ -6115,7 +6641,9 @@
       "english": "hair",
       "difficulty": 2,
       "pronunciation": "das Haar",
-      "altEnglish": [],
+      "altEnglish": [
+        "hairs"
+      ],
       "altTarget": [],
       "example": {
         "de": "Sie hat lange Haare.",
@@ -6129,7 +6657,9 @@
       "english": "skin",
       "difficulty": 2,
       "pronunciation": "die Haut",
-      "altEnglish": [],
+      "altEnglish": [
+        "complexion"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Haut ist trocken im Winter.",
@@ -6174,7 +6704,9 @@
       "english": "shoulder",
       "difficulty": 2,
       "pronunciation": "die Schulter",
-      "altEnglish": [],
+      "altEnglish": [
+        "shoulders"
+      ],
       "altTarget": [],
       "example": {
         "de": "Er trägt den Rucksack auf der Schulter.",
@@ -6188,7 +6720,9 @@
       "english": "headache",
       "difficulty": 2,
       "pronunciation": "die Kopfschmerzen",
-      "altEnglish": [],
+      "altEnglish": [
+        "head pain"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe starke Kopfschmerzen.",
@@ -6202,7 +6736,9 @@
       "english": "fever",
       "difficulty": 2,
       "pronunciation": "das Fieber",
-      "altEnglish": [],
+      "altEnglish": [
+        "temperature"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Kind hat Fieber.",
@@ -6217,7 +6753,9 @@
       "difficulty": 2,
       "pronunciation": "die Krankheit",
       "altEnglish": [
-        "sickness"
+        "sickness",
+        "disease",
+        "ailment"
       ],
       "altTarget": [],
       "example": {
@@ -6233,7 +6771,8 @@
       "difficulty": 2,
       "pronunciation": "die Grippe",
       "altEnglish": [
-        "influenza"
+        "influenza",
+        "the flu"
       ],
       "altTarget": [],
       "example": {
@@ -6249,7 +6788,9 @@
       "difficulty": 2,
       "pronunciation": "die Medizin",
       "altEnglish": [
-        "medication"
+        "medication",
+        "remedy",
+        "drug"
       ],
       "altTarget": [],
       "example": {
@@ -6265,7 +6806,8 @@
       "difficulty": 2,
       "pronunciation": "die Tablette",
       "altEnglish": [
-        "pill"
+        "pill",
+        "tab"
       ],
       "altTarget": [],
       "example": {
@@ -6281,7 +6823,8 @@
       "difficulty": 2,
       "pronunciation": "die Apotheke",
       "altEnglish": [
-        "chemist"
+        "chemist",
+        "drugstore"
       ],
       "altTarget": [],
       "example": {
@@ -6296,7 +6839,9 @@
       "english": "hospital",
       "difficulty": 2,
       "pronunciation": "das Krankenhaus",
-      "altEnglish": [],
+      "altEnglish": [
+        "infirmary"
+      ],
       "altTarget": [],
       "example": {
         "de": "Er liegt im Krankenhaus.",
@@ -6311,7 +6856,8 @@
       "difficulty": 2,
       "pronunciation": "die Gesundheit",
       "altEnglish": [
-        "wellbeing"
+        "wellbeing",
+        "healthcare"
       ],
       "altTarget": [],
       "example": {
@@ -6327,7 +6873,8 @@
       "difficulty": 2,
       "pronunciation": "der Schmerz",
       "altEnglish": [
-        "ache"
+        "ache",
+        "soreness"
       ],
       "altTarget": [],
       "example": {
@@ -6343,7 +6890,8 @@
       "difficulty": 2,
       "pronunciation": "das Pflaster",
       "altEnglish": [
-        "band-aid"
+        "band-aid",
+        "sticking plaster"
       ],
       "altTarget": [],
       "example": {
@@ -6358,7 +6906,9 @@
       "english": "bandage",
       "difficulty": 3,
       "pronunciation": "der Verband",
-      "altEnglish": [],
+      "altEnglish": [
+        "dressing"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Verband muss gewechselt werden.",
@@ -6373,7 +6923,8 @@
       "difficulty": 2,
       "pronunciation": "die Brille",
       "altEnglish": [
-        "spectacles"
+        "spectacles",
+        "eyeglasses"
       ],
       "altTarget": [],
       "example": {
@@ -6388,7 +6939,9 @@
       "english": "dentist",
       "difficulty": 2,
       "pronunciation": "der Zahnarzt",
-      "altEnglish": [],
+      "altEnglish": [
+        "dental surgeon"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe morgen einen Termin beim Zahnarzt.",
@@ -6402,7 +6955,9 @@
       "english": "cough",
       "difficulty": 2,
       "pronunciation": "der Husten",
-      "altEnglish": [],
+      "altEnglish": [
+        "coughing"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Husten ist sehr stark.",
@@ -6417,7 +6972,8 @@
       "difficulty": 2,
       "pronunciation": "die Erkältung",
       "altEnglish": [
-        "common cold"
+        "common cold",
+        "head cold"
       ],
       "altTarget": [],
       "example": {
@@ -6433,7 +6989,8 @@
       "difficulty": 3,
       "pronunciation": "die Verletzung",
       "altEnglish": [
-        "wound"
+        "wound",
+        "lesion"
       ],
       "altTarget": [],
       "example": {
@@ -6448,7 +7005,9 @@
       "english": "diet",
       "difficulty": 3,
       "pronunciation": "die Diät",
-      "altEnglish": [],
+      "altEnglish": [
+        "regime"
+      ],
       "altTarget": [],
       "example": {
         "de": "Sie macht eine Diät.",
@@ -6476,7 +7035,9 @@
       "english": "bread",
       "difficulty": 1,
       "pronunciation": "das Brot",
-      "altEnglish": [],
+      "altEnglish": [
+        "loaf"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich kaufe frisches Brot.",
@@ -6490,7 +7051,10 @@
       "english": "bread roll",
       "difficulty": 1,
       "pronunciation": "die Semmel",
-      "altEnglish": [],
+      "altEnglish": [
+        "roll",
+        "bun"
+      ],
       "altTarget": [
         "das Weckerl",
         "das Brötchen"
@@ -6508,7 +7072,8 @@
       "difficulty": 1,
       "pronunciation": "das Gemüse",
       "altEnglish": [
-        "veg"
+        "veg",
+        "greens"
       ],
       "altTarget": [],
       "example": {
@@ -6523,7 +7088,9 @@
       "english": "fruit",
       "difficulty": 1,
       "pronunciation": "das Obst",
-      "altEnglish": [],
+      "altEnglish": [
+        "fruits"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich esse jeden Tag Obst.",
@@ -6593,7 +7160,9 @@
       "english": "grape",
       "difficulty": 2,
       "pronunciation": "die Traube",
-      "altEnglish": [],
+      "altEnglish": [
+        "grapes"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Trauben sind süß.",
@@ -6607,7 +7176,9 @@
       "english": "strawberry",
       "difficulty": 2,
       "pronunciation": "die Erdbeere",
-      "altEnglish": [],
+      "altEnglish": [
+        "strawberries"
+      ],
       "altTarget": [],
       "example": {
         "de": "Erdbeeren schmecken im Sommer am besten.",
@@ -6637,7 +7208,9 @@
       "english": "cherry",
       "difficulty": 2,
       "pronunciation": "die Kirsche",
-      "altEnglish": [],
+      "altEnglish": [
+        "cherries"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Kirschen sind rot.",
@@ -6651,7 +7224,9 @@
       "english": "lemon",
       "difficulty": 2,
       "pronunciation": "die Zitrone",
-      "altEnglish": [],
+      "altEnglish": [
+        "lemons"
+      ],
       "altTarget": [],
       "example": {
         "de": "Gib etwas Zitrone in den Tee.",
@@ -6665,7 +7240,9 @@
       "english": "cucumber",
       "difficulty": 2,
       "pronunciation": "die Gurke",
-      "altEnglish": [],
+      "altEnglish": [
+        "gherkin"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Gurke gehört in den Salat.",
@@ -6697,7 +7274,9 @@
       "english": "onion",
       "difficulty": 2,
       "pronunciation": "die Zwiebel",
-      "altEnglish": [],
+      "altEnglish": [
+        "onions"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich schneide eine Zwiebel.",
@@ -6711,7 +7290,9 @@
       "english": "garlic",
       "difficulty": 2,
       "pronunciation": "der Knoblauch",
-      "altEnglish": [],
+      "altEnglish": [
+        "garlic clove"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich brauche eine Knoblauchzehe.",
@@ -6741,7 +7322,9 @@
       "english": "carrot",
       "difficulty": 2,
       "pronunciation": "die Karotte",
-      "altEnglish": [],
+      "altEnglish": [
+        "carrots"
+      ],
       "altTarget": [
         "die Möhre"
       ],
@@ -6773,7 +7356,9 @@
       "english": "cabbage",
       "difficulty": 2,
       "pronunciation": "der Kohl",
-      "altEnglish": [],
+      "altEnglish": [
+        "kale"
+      ],
       "altTarget": [],
       "example": {
         "de": "Kohl ist ein Wintergemüse.",
@@ -6802,7 +7387,8 @@
       "difficulty": 2,
       "pronunciation": "der Pilz",
       "altEnglish": [
-        "mushrooms"
+        "mushrooms",
+        "fungus"
       ],
       "altTarget": [
         "der Schwammerl"
@@ -6819,7 +7405,9 @@
       "english": "pea",
       "difficulty": 2,
       "pronunciation": "die Erbse",
-      "altEnglish": [],
+      "altEnglish": [
+        "peas"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Erbsen kommen in die Suppe.",
@@ -6834,7 +7422,8 @@
       "difficulty": 2,
       "pronunciation": "die Bohne",
       "altEnglish": [
-        "beans"
+        "beans",
+        "kidney bean"
       ],
       "altTarget": [
         "die Fisole"
@@ -6869,7 +7458,9 @@
       "english": "pumpkin",
       "difficulty": 3,
       "pronunciation": "der Kürbis",
-      "altEnglish": [],
+      "altEnglish": [
+        "squash"
+      ],
       "altTarget": [],
       "example": {
         "de": "Im Herbst kochen wir Kürbissuppe.",
@@ -6921,7 +7512,9 @@
       "english": "rice",
       "difficulty": 1,
       "pronunciation": "der Reis",
-      "altEnglish": [],
+      "altEnglish": [
+        "rice dish"
+      ],
       "altTarget": [],
       "example": {
         "de": "Zum Curry essen wir Reis.",
@@ -6935,7 +7528,9 @@
       "english": "pasta",
       "difficulty": 1,
       "pronunciation": "die Nudeln",
-      "altEnglish": [],
+      "altEnglish": [
+        "noodles"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Nudeln sind fertig.",
@@ -6949,7 +7544,9 @@
       "english": "flour",
       "difficulty": 2,
       "pronunciation": "das Mehl",
-      "altEnglish": [],
+      "altEnglish": [
+        "meal"
+      ],
       "altTarget": [],
       "example": {
         "de": "Für den Kuchen brauche ich Mehl.",
@@ -6963,7 +7560,9 @@
       "english": "sugar",
       "difficulty": 1,
       "pronunciation": "der Zucker",
-      "altEnglish": [],
+      "altEnglish": [
+        "sugar cubes"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich nehme zwei Löffel Zucker.",
@@ -6977,7 +7576,9 @@
       "english": "salt",
       "difficulty": 1,
       "pronunciation": "das Salz",
-      "altEnglish": [],
+      "altEnglish": [
+        "salts"
+      ],
       "altTarget": [],
       "example": {
         "de": "Gib bitte etwas Salz dazu.",
@@ -6991,7 +7592,9 @@
       "english": "pepper",
       "difficulty": 2,
       "pronunciation": "der Pfeffer",
-      "altEnglish": [],
+      "altEnglish": [
+        "chilli"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Pfeffer ist auf dem Tisch.",
@@ -7005,7 +7608,9 @@
       "english": "oil",
       "difficulty": 2,
       "pronunciation": "das Öl",
-      "altEnglish": [],
+      "altEnglish": [
+        "cooking oil"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir brauchen Öl zum Braten.",
@@ -7061,7 +7666,9 @@
       "english": "cheese",
       "difficulty": 1,
       "pronunciation": "der Käse",
-      "altEnglish": [],
+      "altEnglish": [
+        "cheeses"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Käse ist sehr würzig.",
@@ -7093,7 +7700,9 @@
       "english": "quark",
       "difficulty": 2,
       "pronunciation": "der Topfen",
-      "altEnglish": [],
+      "altEnglish": [
+        "cottage cheese"
+      ],
       "altTarget": [
         "der Quark"
       ],
@@ -7109,7 +7718,9 @@
       "english": "cream",
       "difficulty": 3,
       "pronunciation": "der Obers",
-      "altEnglish": [],
+      "altEnglish": [
+        "whipped cream"
+      ],
       "altTarget": [
         "die Sahne"
       ],
@@ -7141,7 +7752,9 @@
       "english": "meat",
       "difficulty": 1,
       "pronunciation": "das Fleisch",
-      "altEnglish": [],
+      "altEnglish": [
+        "flesh"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Fleisch ist zart.",
@@ -7175,7 +7788,9 @@
       "english": "schnitzel",
       "difficulty": 1,
       "pronunciation": "das Schnitzel",
-      "altEnglish": [],
+      "altEnglish": [
+        "cutlet"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Schnitzel ist knusprig.",
@@ -7189,7 +7804,10 @@
       "english": "minced meat",
       "difficulty": 3,
       "pronunciation": "das Faschierte",
-      "altEnglish": [],
+      "altEnglish": [
+        "mince",
+        "ground meat"
+      ],
       "altTarget": [
         "das Hackfleisch"
       ],
@@ -7205,7 +7823,9 @@
       "english": "ham",
       "difficulty": 2,
       "pronunciation": "der Schinken",
-      "altEnglish": [],
+      "altEnglish": [
+        "cured ham"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Schinken ist dünn geschnitten.",
@@ -7219,7 +7839,9 @@
       "english": "sausage",
       "difficulty": 2,
       "pronunciation": "die Wurst",
-      "altEnglish": [],
+      "altEnglish": [
+        "sausages"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Wurst liegt im Kühlschrank.",
@@ -7234,7 +7856,8 @@
       "difficulty": 2,
       "pronunciation": "das Würstel",
       "altEnglish": [
-        "wiener"
+        "wiener",
+        "hot dog"
       ],
       "altTarget": [
         "das Würstchen"
@@ -7265,7 +7888,9 @@
       "english": "fish",
       "difficulty": 2,
       "pronunciation": "der Fisch",
-      "altEnglish": [],
+      "altEnglish": [
+        "fish (food)"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Fisch riecht frisch.",
@@ -7279,7 +7904,9 @@
       "english": "water",
       "difficulty": 1,
       "pronunciation": "das Wasser",
-      "altEnglish": [],
+      "altEnglish": [
+        "waters"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ein Glas Wasser, bitte.",
@@ -7293,7 +7920,9 @@
       "english": "coffee",
       "difficulty": 1,
       "pronunciation": "der Kaffee",
-      "altEnglish": [],
+      "altEnglish": [
+        "espresso"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich trinke einen Kaffee am Morgen.",
@@ -7321,7 +7950,9 @@
       "english": "juice",
       "difficulty": 2,
       "pronunciation": "der Saft",
-      "altEnglish": [],
+      "altEnglish": [
+        "fruit juice"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich trinke Orangensaft.",
@@ -7335,7 +7966,9 @@
       "english": "beer",
       "difficulty": 1,
       "pronunciation": "das Bier",
-      "altEnglish": [],
+      "altEnglish": [
+        "lager"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ein Bier, bitte!",
@@ -7349,7 +7982,9 @@
       "english": "wine",
       "difficulty": 1,
       "pronunciation": "der Wein",
-      "altEnglish": [],
+      "altEnglish": [
+        "wines"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Wein ist aus Österreich.",
@@ -7365,7 +8000,9 @@
       "pronunciation": "die Limo",
       "altEnglish": [
         "soft drink",
-        "fizzy drink"
+        "fizzy drink",
+        "soda",
+        "pop"
       ],
       "altTarget": [
         "die Limonade"
@@ -7382,7 +8019,9 @@
       "english": "cake",
       "difficulty": 2,
       "pronunciation": "der Kuchen",
-      "altEnglish": [],
+      "altEnglish": [
+        "gateau"
+      ],
       "altTarget": [
         "die Torte"
       ],
@@ -7399,7 +8038,8 @@
       "difficulty": 3,
       "pronunciation": "die Torte",
       "altEnglish": [
-        "layer cake"
+        "layer cake",
+        "cake"
       ],
       "altTarget": [],
       "example": {
@@ -7414,7 +8054,9 @@
       "english": "chocolate",
       "difficulty": 2,
       "pronunciation": "die Schokolade",
-      "altEnglish": [],
+      "altEnglish": [
+        "hot chocolate"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich esse gern Schokolade.",
@@ -7429,7 +8071,8 @@
       "difficulty": 1,
       "pronunciation": "das Eis",
       "altEnglish": [
-        "gelato"
+        "gelato",
+        "ice"
       ],
       "altTarget": [
         "das Speiseeis"
@@ -7447,7 +8090,8 @@
       "difficulty": 2,
       "pronunciation": "der Keks",
       "altEnglish": [
-        "cookie"
+        "cookie",
+        "cracker"
       ],
       "altTarget": [],
       "example": {
@@ -7462,7 +8106,9 @@
       "english": "muesli",
       "difficulty": 3,
       "pronunciation": "das Müsli",
-      "altEnglish": [],
+      "altEnglish": [
+        "cereal"
+      ],
       "altTarget": [],
       "example": {
         "de": "Zum Frühstück esse ich Müsli.",
@@ -7476,7 +8122,9 @@
       "english": "jam",
       "difficulty": 3,
       "pronunciation": "die Marmelade",
-      "altEnglish": [],
+      "altEnglish": [
+        "jelly"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Marmelade ist aus Erdbeeren.",
@@ -7504,7 +8152,9 @@
       "english": "soup",
       "difficulty": 2,
       "pronunciation": "die Suppe",
-      "altEnglish": [],
+      "altEnglish": [
+        "broth"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Suppe ist sehr heiß.",
@@ -7518,7 +8168,9 @@
       "english": "breakfast",
       "difficulty": 1,
       "pronunciation": "das Frühstück",
-      "altEnglish": [],
+      "altEnglish": [
+        "breakfast meal"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Frühstück ist um sieben.",
@@ -7533,7 +8185,8 @@
       "difficulty": 1,
       "pronunciation": "das Mittagessen",
       "altEnglish": [
-        "midday meal"
+        "midday meal",
+        "lunchtime"
       ],
       "altTarget": [],
       "example": {
@@ -7549,7 +8202,8 @@
       "difficulty": 1,
       "pronunciation": "das Abendessen",
       "altEnglish": [
-        "supper"
+        "supper",
+        "evening meal"
       ],
       "altTarget": [],
       "example": {
@@ -7565,7 +8219,8 @@
       "difficulty": 1,
       "pronunciation": "das Essen",
       "altEnglish": [
-        "meal"
+        "meal",
+        "grub"
       ],
       "altTarget": [],
       "example": {
@@ -7580,7 +8235,9 @@
       "english": "hunger",
       "difficulty": 2,
       "pronunciation": "der Hunger",
-      "altEnglish": [],
+      "altEnglish": [
+        "starvation"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe großen Hunger.",
@@ -7594,7 +8251,9 @@
       "english": "thirst",
       "difficulty": 2,
       "pronunciation": "der Durst",
-      "altEnglish": [],
+      "altEnglish": [
+        "thirstiness"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe großen Durst.",
@@ -7608,7 +8267,9 @@
       "english": "menu",
       "difficulty": 2,
       "pronunciation": "die Speisekarte",
-      "altEnglish": [],
+      "altEnglish": [
+        "set menu"
+      ],
       "altTarget": [],
       "example": {
         "de": "Kann ich bitte die Speisekarte haben?",
@@ -7622,7 +8283,9 @@
       "english": "restaurant",
       "difficulty": 1,
       "pronunciation": "das Restaurant",
-      "altEnglish": [],
+      "altEnglish": [
+        "eatery"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir essen im Restaurant am Hauptplatz.",
@@ -7713,7 +8376,9 @@
       "english": "spoon",
       "difficulty": 1,
       "pronunciation": "der Löffel",
-      "altEnglish": [],
+      "altEnglish": [
+        "ladle"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich brauche einen Löffel für die Suppe.",
@@ -7728,7 +8393,8 @@
       "difficulty": 1,
       "pronunciation": "die Tasse",
       "altEnglish": [
-        "mug"
+        "mug",
+        "teacup"
       ],
       "altTarget": [],
       "example": {
@@ -7743,7 +8409,9 @@
       "english": "glass",
       "difficulty": 1,
       "pronunciation": "das Glas",
-      "altEnglish": [],
+      "altEnglish": [
+        "tumbler"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Glas ist leer.",
@@ -7757,7 +8425,9 @@
       "english": "bottle",
       "difficulty": 1,
       "pronunciation": "die Flasche",
-      "altEnglish": [],
+      "altEnglish": [
+        "flask"
+      ],
       "altTarget": [],
       "example": {
         "de": "Eine Flasche Wasser, bitte.",
@@ -7772,7 +8442,8 @@
       "difficulty": 2,
       "pronunciation": "die Pfanne",
       "altEnglish": [
-        "skillet"
+        "skillet",
+        "pan"
       ],
       "altTarget": [],
       "example": {
@@ -7788,7 +8459,8 @@
       "difficulty": 2,
       "pronunciation": "der Topf",
       "altEnglish": [
-        "saucepan"
+        "saucepan",
+        "pan"
       ],
       "altTarget": [],
       "example": {
@@ -7803,7 +8475,9 @@
       "english": "bowl",
       "difficulty": 2,
       "pronunciation": "die Schüssel",
-      "altEnglish": [],
+      "altEnglish": [
+        "dish"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Salat ist in der Schüssel.",
@@ -7848,7 +8522,8 @@
       "difficulty": 3,
       "pronunciation": "der Herd",
       "altEnglish": [
-        "cooker"
+        "cooker",
+        "hob"
       ],
       "altTarget": [],
       "example": {
@@ -7864,7 +8539,8 @@
       "difficulty": 3,
       "pronunciation": "die Portion",
       "altEnglish": [
-        "serving"
+        "serving",
+        "helping"
       ],
       "altTarget": [],
       "example": {
@@ -7879,7 +8555,9 @@
       "english": "snack",
       "difficulty": 2,
       "pronunciation": "der Snack",
-      "altEnglish": [],
+      "altEnglish": [
+        "afternoon snack"
+      ],
       "altTarget": [
         "die Jause"
       ],
@@ -7896,7 +8574,8 @@
       "difficulty": 3,
       "pronunciation": "das Gewürz",
       "altEnglish": [
-        "seasoning"
+        "seasoning",
+        "condiment"
       ],
       "altTarget": [],
       "example": {
@@ -7911,7 +8590,9 @@
       "english": "sauce",
       "difficulty": 3,
       "pronunciation": "die Soße",
-      "altEnglish": [],
+      "altEnglish": [
+        "gravy"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Soße ist sehr gut.",
@@ -7974,7 +8655,8 @@
       "difficulty": 2,
       "pronunciation": "der Markt",
       "altEnglish": [
-        "marketplace"
+        "marketplace",
+        "fair"
       ],
       "altTarget": [],
       "example": {
@@ -7990,7 +8672,8 @@
       "difficulty": 2,
       "pronunciation": "der Laden",
       "altEnglish": [
-        "store"
+        "store",
+        "outlet"
       ],
       "altTarget": [
         "das Geschäft"
@@ -8027,7 +8710,9 @@
       "difficulty": 1,
       "pronunciation": "die Kasse",
       "altEnglish": [
-        "till"
+        "till",
+        "cash desk",
+        "cashier"
       ],
       "altTarget": [
         "die Kassa"
@@ -8063,7 +8748,9 @@
       "difficulty": 2,
       "pronunciation": "die Tüte",
       "altEnglish": [
-        "plastic bag"
+        "plastic bag",
+        "bag",
+        "sack"
       ],
       "altTarget": [
         "das Sackerl"
@@ -8081,7 +8768,8 @@
       "difficulty": 2,
       "pronunciation": "das Sackerl",
       "altEnglish": [
-        "carrier bag"
+        "carrier bag",
+        "bag"
       ],
       "altTarget": [
         "die Tüte",
@@ -8100,7 +8788,8 @@
       "difficulty": 2,
       "pronunciation": "der Einkauf",
       "altEnglish": [
-        "purchase"
+        "purchase",
+        "buy"
       ],
       "altTarget": [],
       "example": {
@@ -8116,7 +8805,8 @@
       "difficulty": 2,
       "pronunciation": "die Packung",
       "altEnglish": [
-        "packet"
+        "packet",
+        "package"
       ],
       "altTarget": [],
       "example": {
@@ -8132,7 +8822,8 @@
       "difficulty": 1,
       "pronunciation": "das Stück",
       "altEnglish": [
-        "slice"
+        "slice",
+        "item"
       ],
       "altTarget": [],
       "example": {
@@ -8148,7 +8839,8 @@
       "difficulty": 2,
       "pronunciation": "das Angebot",
       "altEnglish": [
-        "deal"
+        "deal",
+        "bargain"
       ],
       "altTarget": [],
       "example": {
@@ -8163,7 +8855,9 @@
       "english": "price",
       "difficulty": 1,
       "pronunciation": "der Preis",
-      "altEnglish": [],
+      "altEnglish": [
+        "rate"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Preis ist sehr niedrig.",
@@ -8177,7 +8871,9 @@
       "english": "discount",
       "difficulty": 2,
       "pronunciation": "der Rabatt",
-      "altEnglish": [],
+      "altEnglish": [
+        "reduction"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich bekomme zehn Prozent Rabatt.",
@@ -8192,7 +8888,8 @@
       "difficulty": 3,
       "pronunciation": "der Gutschein",
       "altEnglish": [
-        "coupon"
+        "coupon",
+        "gift voucher"
       ],
       "altTarget": [],
       "example": {
@@ -8207,7 +8904,9 @@
       "english": "list",
       "difficulty": 2,
       "pronunciation": "die Liste",
-      "altEnglish": [],
+      "altEnglish": [
+        "listing"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich schreibe eine Liste für den Einkauf.",
@@ -8222,7 +8921,8 @@
       "difficulty": 2,
       "pronunciation": "der Zettel",
       "altEnglish": [
-        "slip"
+        "slip",
+        "piece of paper"
       ],
       "altTarget": [
         "die Notiz"
@@ -8239,7 +8939,9 @@
       "english": "receipt",
       "difficulty": 3,
       "pronunciation": "der Bon",
-      "altEnglish": [],
+      "altEnglish": [
+        "slip"
+      ],
       "altTarget": [
         "der Kassenbon",
         "der Beleg"
@@ -8256,7 +8958,9 @@
       "english": "money",
       "difficulty": 1,
       "pronunciation": "das Geld",
-      "altEnglish": [],
+      "altEnglish": [
+        "cash"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe kein Geld dabei.",
@@ -8285,7 +8989,8 @@
       "difficulty": 3,
       "pronunciation": "der Schein",
       "altEnglish": [
-        "bill"
+        "bill",
+        "note"
       ],
       "altTarget": [],
       "example": {
@@ -8348,9 +9053,12 @@
       "pronunciation": "der Geldautomat",
       "altEnglish": [
         "atm",
-        "cashpoint"
+        "cashpoint",
+        "cash dispenser"
       ],
-      "altTarget": [],
+      "altTarget": [
+        "der Bankomat"
+      ],
       "example": {
         "de": "Wo ist der nächste Geldautomat?",
         "en": "Where is the nearest cash machine?"
@@ -8363,7 +9071,9 @@
       "english": "card",
       "difficulty": 1,
       "pronunciation": "die Karte",
-      "altEnglish": [],
+      "altEnglish": [
+        "ticket"
+      ],
       "altTarget": [],
       "example": {
         "de": "Kann ich mit Karte zahlen?",
@@ -8391,7 +9101,9 @@
       "english": "change (money)",
       "difficulty": 3,
       "pronunciation": "das Wechselgeld",
-      "altEnglish": [],
+      "altEnglish": [
+        "coins back"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Wechselgeld stimmt nicht.",
@@ -8405,7 +9117,9 @@
       "english": "size",
       "difficulty": 2,
       "pronunciation": "die Größe",
-      "altEnglish": [],
+      "altEnglish": [
+        "dimensions"
+      ],
       "altTarget": [],
       "example": {
         "de": "Welche Größe haben Sie?",
@@ -8420,7 +9134,8 @@
       "difficulty": 2,
       "pronunciation": "die Farbe",
       "altEnglish": [
-        "color"
+        "color",
+        "hue"
       ],
       "altTarget": [],
       "example": {
@@ -8435,7 +9150,9 @@
       "english": "sale",
       "difficulty": 3,
       "pronunciation": "der Verkauf",
-      "altEnglish": [],
+      "altEnglish": [
+        "selling"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Verkauf beginnt am Montag.",
@@ -8450,7 +9167,8 @@
       "difficulty": 3,
       "pronunciation": "die Ware",
       "altEnglish": [
-        "product"
+        "product",
+        "merchandise"
       ],
       "altTarget": [],
       "example": {
@@ -8466,7 +9184,8 @@
       "difficulty": 3,
       "pronunciation": "die Kosten",
       "altEnglish": [
-        "cost"
+        "cost",
+        "expenses"
       ],
       "altTarget": [],
       "example": {
@@ -8481,7 +9200,9 @@
       "english": "rent",
       "difficulty": 2,
       "pronunciation": "die Miete",
-      "altEnglish": [],
+      "altEnglish": [
+        "rental"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Miete ist sehr hoch.",
@@ -8495,7 +9216,9 @@
       "english": "tax",
       "difficulty": 3,
       "pronunciation": "die Steuer",
-      "altEnglish": [],
+      "altEnglish": [
+        "levy"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Steuer muss bezahlt werden.",
@@ -8509,7 +9232,9 @@
       "english": "deposit",
       "difficulty": 3,
       "pronunciation": "das Pfand",
-      "altEnglish": [],
+      "altEnglish": [
+        "bond"
+      ],
       "altTarget": [],
       "example": {
         "de": "Auf die Flasche gibt es Pfand.",
@@ -8523,7 +9248,9 @@
       "english": "bag",
       "difficulty": 2,
       "pronunciation": "die Tasche",
-      "altEnglish": [],
+      "altEnglish": [
+        "pocket"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe den Schlüssel in der Tasche.",
@@ -8538,7 +9265,8 @@
       "difficulty": 2,
       "pronunciation": "der Rucksack",
       "altEnglish": [
-        "rucksack"
+        "rucksack",
+        "knapsack"
       ],
       "altTarget": [],
       "example": {
@@ -8553,7 +9281,9 @@
       "english": "suitcase",
       "difficulty": 2,
       "pronunciation": "der Koffer",
-      "altEnglish": [],
+      "altEnglish": [
+        "case"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Koffer ist sehr groß.",
@@ -8568,7 +9298,8 @@
       "difficulty": 3,
       "pronunciation": "die Waage",
       "altEnglish": [
-        "scale"
+        "scale",
+        "balance"
       ],
       "altTarget": [],
       "example": {
@@ -8584,7 +9315,8 @@
       "difficulty": 2,
       "pronunciation": "das Paket",
       "altEnglish": [
-        "package"
+        "package",
+        "packet"
       ],
       "altTarget": [],
       "example": {
@@ -8599,7 +9331,9 @@
       "english": "packaging",
       "difficulty": 3,
       "pronunciation": "die Verpackung",
-      "altEnglish": [],
+      "altEnglish": [
+        "packing"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Verpackung ist aus Plastik.",
@@ -8614,7 +9348,8 @@
       "difficulty": 1,
       "pronunciation": "das Haus",
       "altEnglish": [
-        "home"
+        "home",
+        "residence"
       ],
       "altTarget": [],
       "example": {
@@ -8710,7 +9445,8 @@
       "altEnglish": [
         "restroom",
         "loo",
-        "wc"
+        "wc",
+        "lavatory"
       ],
       "altTarget": [
         "das WC",
@@ -8731,7 +9467,8 @@
       "altEnglish": [
         "restroom",
         "loo",
-        "wc"
+        "wc",
+        "lavatory"
       ],
       "altTarget": [
         "die Toilette",
@@ -8751,7 +9488,8 @@
       "pronunciation": "das Wohnzimmer",
       "altEnglish": [
         "lounge",
-        "sitting room"
+        "sitting room",
+        "front room"
       ],
       "altTarget": [],
       "example": {
@@ -8766,7 +9504,9 @@
       "english": "bedroom",
       "difficulty": 1,
       "pronunciation": "das Schlafzimmer",
-      "altEnglish": [],
+      "altEnglish": [
+        "bedchamber"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Schlafzimmer ist ruhig.",
@@ -8780,7 +9520,9 @@
       "english": "garden",
       "difficulty": 1,
       "pronunciation": "der Garten",
-      "altEnglish": [],
+      "altEnglish": [
+        "yard"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir grillen im Garten.",
@@ -8794,7 +9536,9 @@
       "english": "balcony",
       "difficulty": 2,
       "pronunciation": "der Balkon",
-      "altEnglish": [],
+      "altEnglish": [
+        "terrace"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Balkon hat eine schöne Aussicht.",
@@ -8808,7 +9552,9 @@
       "english": "door",
       "difficulty": 1,
       "pronunciation": "die Tür",
-      "altEnglish": [],
+      "altEnglish": [
+        "doorway"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mach bitte die Tür zu.",
@@ -8822,7 +9568,9 @@
       "english": "window",
       "difficulty": 1,
       "pronunciation": "das Fenster",
-      "altEnglish": [],
+      "altEnglish": [
+        "window frame"
+      ],
       "altTarget": [],
       "example": {
         "de": "Öffne das Fenster, es ist heiß.",
@@ -8837,7 +9585,8 @@
       "difficulty": 2,
       "pronunciation": "die Treppe",
       "altEnglish": [
-        "staircase"
+        "staircase",
+        "steps"
       ],
       "altTarget": [
         "die Stiege"
@@ -8854,7 +9603,9 @@
       "english": "floor",
       "difficulty": 2,
       "pronunciation": "der Boden",
-      "altEnglish": [],
+      "altEnglish": [
+        "flooring"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Boden ist aus Holz.",
@@ -8868,7 +9619,9 @@
       "english": "wall",
       "difficulty": 2,
       "pronunciation": "die Wand",
-      "altEnglish": [],
+      "altEnglish": [
+        "partition"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Bild hängt an der Wand.",
@@ -8882,7 +9635,9 @@
       "english": "roof",
       "difficulty": 2,
       "pronunciation": "das Dach",
-      "altEnglish": [],
+      "altEnglish": [
+        "rooftop"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Dach ist neu.",
@@ -8912,7 +9667,9 @@
       "english": "bed",
       "difficulty": 1,
       "pronunciation": "das Bett",
-      "altEnglish": [],
+      "altEnglish": [
+        "bunk"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Bett ist sehr bequem.",
@@ -8926,7 +9683,9 @@
       "english": "table",
       "difficulty": 1,
       "pronunciation": "der Tisch",
-      "altEnglish": [],
+      "altEnglish": [
+        "desk"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Tisch ist gedeckt.",
@@ -8940,7 +9699,9 @@
       "english": "chair",
       "difficulty": 1,
       "pronunciation": "der Stuhl",
-      "altEnglish": [],
+      "altEnglish": [
+        "seat"
+      ],
       "altTarget": [],
       "example": {
         "de": "Setz dich auf den Stuhl.",
@@ -8955,7 +9716,8 @@
       "difficulty": 2,
       "pronunciation": "die Couch",
       "altEnglish": [
-        "couch"
+        "couch",
+        "settee"
       ],
       "altTarget": [
         "das Sofa"
@@ -8974,7 +9736,8 @@
       "pronunciation": "der Schrank",
       "altEnglish": [
         "wardrobe",
-        "closet"
+        "closet",
+        "cabinet"
       ],
       "altTarget": [
         "der Kasten"
@@ -8991,7 +9754,9 @@
       "english": "shelf",
       "difficulty": 2,
       "pronunciation": "das Regal",
-      "altEnglish": [],
+      "altEnglish": [
+        "rack"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Bücher stehen im Regal.",
@@ -9005,7 +9770,9 @@
       "english": "lamp",
       "difficulty": 1,
       "pronunciation": "die Lampe",
-      "altEnglish": [],
+      "altEnglish": [
+        "light"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Lampe ist kaputt.",
@@ -9034,7 +9801,8 @@
       "difficulty": 2,
       "pronunciation": "der Teppich",
       "altEnglish": [
-        "rug"
+        "rug",
+        "mat"
       ],
       "altTarget": [],
       "example": {
@@ -9049,7 +9817,9 @@
       "english": "cushion",
       "difficulty": 2,
       "pronunciation": "das Kissen",
-      "altEnglish": [],
+      "altEnglish": [
+        "pillow"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Kissen ist sehr weich.",
@@ -9100,7 +9870,9 @@
       "english": "radio",
       "difficulty": 2,
       "pronunciation": "das Radio",
-      "altEnglish": [],
+      "altEnglish": [
+        "radio set"
+      ],
       "altTarget": [],
       "example": {
         "de": "Im Auto hören wir Radio.",
@@ -9114,7 +9886,9 @@
       "english": "washing machine",
       "difficulty": 2,
       "pronunciation": "die Waschmaschine",
-      "altEnglish": [],
+      "altEnglish": [
+        "washer"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Wäsche ist in der Waschmaschine.",
@@ -9129,7 +9903,8 @@
       "difficulty": 3,
       "pronunciation": "der Staubsauger",
       "altEnglish": [
-        "hoover"
+        "hoover",
+        "vacuum"
       ],
       "altTarget": [],
       "example": {
@@ -9144,7 +9919,9 @@
       "english": "broom",
       "difficulty": 3,
       "pronunciation": "der Besen",
-      "altEnglish": [],
+      "altEnglish": [
+        "brush"
+      ],
       "altTarget": [],
       "example": {
         "de": "Kehr den Boden mit dem Besen.",
@@ -9160,7 +9937,8 @@
       "pronunciation": "der Müll",
       "altEnglish": [
         "garbage",
-        "trash"
+        "trash",
+        "refuse"
       ],
       "altTarget": [],
       "example": {
@@ -9177,7 +9955,8 @@
       "pronunciation": "die Mülltonne",
       "altEnglish": [
         "trash can",
-        "garbage can"
+        "garbage can",
+        "wastebin"
       ],
       "altTarget": [
         "der Mistkübel"
@@ -9194,7 +9973,9 @@
       "english": "soap",
       "difficulty": 2,
       "pronunciation": "die Seife",
-      "altEnglish": [],
+      "altEnglish": [
+        "detergent"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Seife riecht gut.",
@@ -9208,7 +9989,9 @@
       "english": "shower",
       "difficulty": 2,
       "pronunciation": "die Dusche",
-      "altEnglish": [],
+      "altEnglish": [
+        "showering"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Dusche ist im Keller.",
@@ -9253,7 +10036,8 @@
       "difficulty": 2,
       "pronunciation": "das Toilettenpapier",
       "altEnglish": [
-        "loo roll"
+        "loo roll",
+        "toilet roll"
       ],
       "altTarget": [],
       "example": {
@@ -9269,7 +10053,8 @@
       "difficulty": 3,
       "pronunciation": "die Heizung",
       "altEnglish": [
-        "heater"
+        "heater",
+        "central heating"
       ],
       "altTarget": [],
       "example": {
@@ -9285,7 +10070,8 @@
       "difficulty": 3,
       "pronunciation": "der Strom",
       "altEnglish": [
-        "power"
+        "power",
+        "current"
       ],
       "altTarget": [],
       "example": {
@@ -9302,7 +10088,8 @@
       "pronunciation": "die Steckdose",
       "altEnglish": [
         "socket",
-        "outlet"
+        "outlet",
+        "plug"
       ],
       "altTarget": [],
       "example": {
@@ -9333,7 +10120,9 @@
       "english": "light",
       "difficulty": 2,
       "pronunciation": "das Licht",
-      "altEnglish": [],
+      "altEnglish": [
+        "daylight"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mach bitte das Licht an.",
@@ -9348,7 +10137,8 @@
       "difficulty": 3,
       "pronunciation": "der Schalter",
       "altEnglish": [
-        "counter"
+        "counter",
+        "light switch"
       ],
       "altTarget": [],
       "example": {
@@ -9395,7 +10185,8 @@
       "pronunciation": "der Briefkasten",
       "altEnglish": [
         "mailbox",
-        "postbox"
+        "postbox",
+        "post box"
       ],
       "altTarget": [],
       "example": {
@@ -9426,7 +10217,9 @@
       "english": "doorbell",
       "difficulty": 3,
       "pronunciation": "die Klingel",
-      "altEnglish": [],
+      "altEnglish": [
+        "buzzer"
+      ],
       "altTarget": [],
       "example": {
         "de": "Drück bitte auf die Klingel.",
@@ -9441,7 +10234,8 @@
       "difficulty": 2,
       "pronunciation": "die Kleidung",
       "altEnglish": [
-        "clothes"
+        "clothes",
+        "garments"
       ],
       "altTarget": [
         "das Gwand"
@@ -9473,7 +10267,8 @@
       "difficulty": 1,
       "pronunciation": "die Hose",
       "altEnglish": [
-        "pants"
+        "pants",
+        "slacks"
       ],
       "altTarget": [],
       "example": {
@@ -9502,7 +10297,9 @@
       "english": "dress",
       "difficulty": 1,
       "pronunciation": "das Kleid",
-      "altEnglish": [],
+      "altEnglish": [
+        "gown"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Kleid ist sehr schön.",
@@ -9518,7 +10315,8 @@
       "pronunciation": "der Pulli",
       "altEnglish": [
         "sweater",
-        "pullover"
+        "pullover",
+        "jersey"
       ],
       "altTarget": [
         "der Pullover"
@@ -9535,7 +10333,9 @@
       "english": "jacket",
       "difficulty": 1,
       "pronunciation": "die Jacke",
-      "altEnglish": [],
+      "altEnglish": [
+        "coat"
+      ],
       "altTarget": [],
       "example": {
         "de": "Nimm eine Jacke mit.",
@@ -9549,7 +10349,9 @@
       "english": "coat",
       "difficulty": 2,
       "pronunciation": "der Mantel",
-      "altEnglish": [],
+      "altEnglish": [
+        "overcoat"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Mantel ist warm.",
@@ -9610,7 +10412,8 @@
       "difficulty": 3,
       "pronunciation": "die Mütze",
       "altEnglish": [
-        "beanie"
+        "beanie",
+        "woolly hat"
       ],
       "altTarget": [
         "die Kappe"
@@ -9627,7 +10430,9 @@
       "english": "scarf",
       "difficulty": 2,
       "pronunciation": "der Schal",
-      "altEnglish": [],
+      "altEnglish": [
+        "muffler"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Schal ist aus Wolle.",
@@ -9657,7 +10462,9 @@
       "english": "underwear",
       "difficulty": 2,
       "pronunciation": "die Unterwäsche",
-      "altEnglish": [],
+      "altEnglish": [
+        "lingerie"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Unterwäsche ist in der Schublade.",
@@ -9671,7 +10478,9 @@
       "english": "t-shirt",
       "difficulty": 1,
       "pronunciation": "das T-Shirt",
-      "altEnglish": [],
+      "altEnglish": [
+        "vest"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das T-Shirt ist blau.",
@@ -9685,7 +10494,9 @@
       "english": "blouse",
       "difficulty": 2,
       "pronunciation": "die Bluse",
-      "altEnglish": [],
+      "altEnglish": [
+        "top"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Bluse ist aus Seide.",
@@ -9699,7 +10510,9 @@
       "english": "tie",
       "difficulty": 3,
       "pronunciation": "die Krawatte",
-      "altEnglish": [],
+      "altEnglish": [
+        "necktie"
+      ],
       "altTarget": [],
       "example": {
         "de": "Er trägt eine Krawatte zur Arbeit.",
@@ -9729,7 +10542,9 @@
       "english": "belt",
       "difficulty": 2,
       "pronunciation": "der Gürtel",
-      "altEnglish": [],
+      "altEnglish": [
+        "strap"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Gürtel ist zu eng.",
@@ -9743,7 +10558,9 @@
       "english": "suit",
       "difficulty": 2,
       "pronunciation": "der Anzug",
-      "altEnglish": [],
+      "altEnglish": [
+        "outfit"
+      ],
       "altTarget": [],
       "example": {
         "de": "Er trägt einen dunklen Anzug.",
@@ -9759,7 +10576,8 @@
       "pronunciation": "die Regenjacke",
       "altEnglish": [
         "mac",
-        "rain jacket"
+        "rain jacket",
+        "waterproof"
       ],
       "altTarget": [],
       "example": {
@@ -9776,7 +10594,8 @@
       "pronunciation": "die Badehose",
       "altEnglish": [
         "swimsuit",
-        "swimming shorts"
+        "swimming shorts",
+        "trunks"
       ],
       "altTarget": [],
       "example": {
@@ -9792,7 +10611,8 @@
       "difficulty": 3,
       "pronunciation": "der Schlafanzug",
       "altEnglish": [
-        "pajamas"
+        "pajamas",
+        "nightwear"
       ],
       "altTarget": [],
       "example": {
@@ -9853,7 +10673,9 @@
       "english": "ring",
       "difficulty": 3,
       "pronunciation": "der Ring",
-      "altEnglish": [],
+      "altEnglish": [
+        "band"
+      ],
       "altTarget": [],
       "example": {
         "de": "Sie trägt einen goldenen Ring.",
@@ -9883,7 +10705,9 @@
       "english": "bus",
       "difficulty": 1,
       "pronunciation": "der Bus",
-      "altEnglish": [],
+      "altEnglish": [
+        "coach"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Bus kommt um fünf.",
@@ -9914,7 +10738,8 @@
       "difficulty": 2,
       "pronunciation": "die Bahn",
       "altEnglish": [
-        "train"
+        "train",
+        "rail"
       ],
       "altTarget": [
         "der Zug"
@@ -9949,7 +10774,8 @@
       "pronunciation": "die U-Bahn",
       "altEnglish": [
         "subway",
-        "tube"
+        "tube",
+        "metro"
       ],
       "altTarget": [],
       "example": {
@@ -9964,8 +10790,12 @@
       "english": "train station",
       "difficulty": 1,
       "pronunciation": "der Bahnhof",
-      "altEnglish": [],
-      "altTarget": [],
+      "altEnglish": [
+        "station"
+      ],
+      "altTarget": [
+        "die Station"
+      ],
       "example": {
         "de": "Ich treffe dich am Bahnhof.",
         "en": "I'll meet you at the station."
@@ -9979,7 +10809,8 @@
       "difficulty": 2,
       "pronunciation": "die Haltestelle",
       "altEnglish": [
-        "bus stop"
+        "bus stop",
+        "halt"
       ],
       "altTarget": [],
       "example": {
@@ -9995,7 +10826,8 @@
       "difficulty": 2,
       "pronunciation": "der Fahrplan",
       "altEnglish": [
-        "schedule"
+        "schedule",
+        "hours"
       ],
       "altTarget": [],
       "example": {
@@ -10058,7 +10890,8 @@
       "pronunciation": "das Flugzeug",
       "altEnglish": [
         "airplane",
-        "plane"
+        "plane",
+        "aircraft"
       ],
       "altTarget": [],
       "example": {
@@ -10073,7 +10906,9 @@
       "english": "flight",
       "difficulty": 2,
       "pronunciation": "der Flug",
-      "altEnglish": [],
+      "altEnglish": [
+        "trip by air"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Flug war sehr ruhig.",
@@ -10088,7 +10923,8 @@
       "difficulty": 1,
       "pronunciation": "das Auto",
       "altEnglish": [
-        "automobile"
+        "automobile",
+        "motor"
       ],
       "altTarget": [
         "der Wagen",
@@ -10106,7 +10942,9 @@
       "english": "traffic",
       "difficulty": 2,
       "pronunciation": "der Verkehr",
-      "altEnglish": [],
+      "altEnglish": [
+        "traffic flow"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Verkehr ist heute schlimm.",
@@ -10121,7 +10959,8 @@
       "difficulty": 1,
       "pronunciation": "die Straße",
       "altEnglish": [
-        "road"
+        "road",
+        "lane"
       ],
       "altTarget": [],
       "example": {
@@ -10138,7 +10977,8 @@
       "pronunciation": "die Autobahn",
       "altEnglish": [
         "highway",
-        "freeway"
+        "freeway",
+        "expressway"
       ],
       "altTarget": [],
       "example": {
@@ -10154,7 +10994,8 @@
       "difficulty": 2,
       "pronunciation": "die Kreuzung",
       "altEnglish": [
-        "junction"
+        "junction",
+        "intersection"
       ],
       "altTarget": [],
       "example": {
@@ -10188,7 +11029,8 @@
       "pronunciation": "der Parkplatz",
       "altEnglish": [
         "parking spot",
-        "car park"
+        "car park",
+        "parking lot"
       ],
       "altTarget": [],
       "example": {
@@ -10221,7 +11063,8 @@
       "difficulty": 2,
       "pronunciation": "das Benzin",
       "altEnglish": [
-        "gasoline"
+        "gasoline",
+        "fuel"
       ],
       "altTarget": [],
       "example": {
@@ -10238,7 +11081,8 @@
       "pronunciation": "der Führerschein",
       "altEnglish": [
         "driving license",
-        "drivers license"
+        "drivers license",
+        "licence"
       ],
       "altTarget": [],
       "example": {
@@ -10254,7 +11098,8 @@
       "difficulty": 1,
       "pronunciation": "das Fahrrad",
       "altEnglish": [
-        "bike"
+        "bike",
+        "cycle"
       ],
       "altTarget": [
         "das Rad",
@@ -10272,7 +11117,9 @@
       "english": "helmet",
       "difficulty": 2,
       "pronunciation": "der Helm",
-      "altEnglish": [],
+      "altEnglish": [
+        "hard hat"
+      ],
       "altTarget": [],
       "example": {
         "de": "Trag beim Radfahren einen Helm.",
@@ -10287,7 +11134,8 @@
       "difficulty": 1,
       "pronunciation": "der Weg",
       "altEnglish": [
-        "path"
+        "path",
+        "route"
       ],
       "altTarget": [],
       "example": {
@@ -10302,7 +11150,9 @@
       "english": "direction",
       "difficulty": 2,
       "pronunciation": "die Richtung",
-      "altEnglish": [],
+      "altEnglish": [
+        "management"
+      ],
       "altTarget": [],
       "example": {
         "de": "In welche Richtung fahren wir?",
@@ -10362,7 +11212,8 @@
       "difficulty": 2,
       "pronunciation": "das Schiff",
       "altEnglish": [
-        "boat"
+        "boat",
+        "vessel"
       ],
       "altTarget": [],
       "example": {
@@ -10378,7 +11229,8 @@
       "difficulty": 2,
       "pronunciation": "die Reise",
       "altEnglish": [
-        "journey"
+        "journey",
+        "voyage"
       ],
       "altTarget": [],
       "example": {
@@ -10394,7 +11246,8 @@
       "difficulty": 1,
       "pronunciation": "der Urlaub",
       "altEnglish": [
-        "vacation"
+        "vacation",
+        "leave"
       ],
       "altTarget": [],
       "example": {
@@ -10409,7 +11262,9 @@
       "english": "hotel",
       "difficulty": 1,
       "pronunciation": "das Hotel",
-      "altEnglish": [],
+      "altEnglish": [
+        "inn"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Hotel hat einen Pool.",
@@ -10424,7 +11279,8 @@
       "difficulty": 3,
       "pronunciation": "die Unterkunft",
       "altEnglish": [
-        "lodging"
+        "lodging",
+        "housing"
       ],
       "altTarget": [],
       "example": {
@@ -10455,7 +11311,8 @@
       "pronunciation": "der Ausweis",
       "altEnglish": [
         "identity card",
-        "ID"
+        "ID",
+        "identification"
       ],
       "altTarget": [],
       "example": {
@@ -10471,7 +11328,8 @@
       "difficulty": 2,
       "pronunciation": "das Gepäck",
       "altEnglish": [
-        "baggage"
+        "baggage",
+        "bags"
       ],
       "altTarget": [],
       "example": {
@@ -10486,7 +11344,9 @@
       "english": "departure",
       "difficulty": 2,
       "pronunciation": "die Abfahrt",
-      "altEnglish": [],
+      "altEnglish": [
+        "start"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Abfahrt ist um acht.",
@@ -10514,7 +11374,9 @@
       "english": "delay",
       "difficulty": 2,
       "pronunciation": "die Verspätung",
-      "altEnglish": [],
+      "altEnglish": [
+        "lateness"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Zug hat zehn Minuten Verspätung.",
@@ -10544,7 +11406,9 @@
       "english": "connection",
       "difficulty": 3,
       "pronunciation": "die Verbindung",
-      "altEnglish": [],
+      "altEnglish": [
+        "transfer"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Verbindung nach Wien ist gut.",
@@ -10558,7 +11422,9 @@
       "english": "seat",
       "difficulty": 3,
       "pronunciation": "der Sitzplatz",
-      "altEnglish": [],
+      "altEnglish": [
+        "place to sit"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ist dieser Sitzplatz frei?",
@@ -10589,7 +11455,8 @@
       "difficulty": 1,
       "pronunciation": "das Land",
       "altEnglish": [
-        "countryside"
+        "countryside",
+        "state"
       ],
       "altTarget": [],
       "example": {
@@ -10605,7 +11472,8 @@
       "difficulty": 2,
       "pronunciation": "der Ort",
       "altEnglish": [
-        "village"
+        "village",
+        "location"
       ],
       "altTarget": [],
       "example": {
@@ -10620,7 +11488,9 @@
       "english": "corner",
       "difficulty": 2,
       "pronunciation": "die Ecke",
-      "altEnglish": [],
+      "altEnglish": [
+        "nook"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Bank ist an der Ecke.",
@@ -10634,7 +11504,9 @@
       "english": "park",
       "difficulty": 2,
       "pronunciation": "der Park",
-      "altEnglish": [],
+      "altEnglish": [
+        "garden"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir gehen in den Park.",
@@ -10649,7 +11521,8 @@
       "difficulty": 2,
       "pronunciation": "der Platz",
       "altEnglish": [
-        "space"
+        "space",
+        "place"
       ],
       "altTarget": [],
       "example": {
@@ -10666,7 +11539,8 @@
       "pronunciation": "die Grenze",
       "altEnglish": [
         "frontier",
-        "limit"
+        "limit",
+        "boundary"
       ],
       "altTarget": [],
       "example": {
@@ -10695,7 +11569,9 @@
       "english": "church",
       "difficulty": 2,
       "pronunciation": "die Kirche",
-      "altEnglish": [],
+      "altEnglish": [
+        "chapel"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Kirche ist sehr alt.",
@@ -10711,7 +11587,8 @@
       "pronunciation": "das Schloss",
       "altEnglish": [
         "palace",
-        "lock"
+        "lock",
+        "chateau"
       ],
       "altTarget": [],
       "example": {
@@ -10775,7 +11652,9 @@
       "altEnglish": [
         "elevator"
       ],
-      "altTarget": [],
+      "altTarget": [
+        "der Lift"
+      ],
       "example": {
         "de": "Nimm den Aufzug in den dritten Stock.",
         "en": "Take the lift to the third floor."
@@ -10788,7 +11667,9 @@
       "english": "traffic jam",
       "difficulty": 3,
       "pronunciation": "der Stau",
-      "altEnglish": [],
+      "altEnglish": [
+        "congestion"
+      ],
       "altTarget": [],
       "example": {
         "de": "Auf der Autobahn gibt es einen Stau.",
@@ -10836,7 +11717,8 @@
       "difficulty": 2,
       "pronunciation": "die Firma",
       "altEnglish": [
-        "firm"
+        "firm",
+        "enterprise"
       ],
       "altTarget": [
         "das Unternehmen"
@@ -10867,7 +11749,9 @@
       "english": "desk",
       "difficulty": 2,
       "pronunciation": "der Schreibtisch",
-      "altEnglish": [],
+      "altEnglish": [
+        "writing desk"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mein Schreibtisch ist sehr ordentlich.",
@@ -10898,7 +11782,8 @@
       "difficulty": 2,
       "pronunciation": "der Laptop",
       "altEnglish": [
-        "notebook computer"
+        "notebook computer",
+        "notebook"
       ],
       "altTarget": [],
       "example": {
@@ -10914,7 +11799,8 @@
       "difficulty": 2,
       "pronunciation": "das Telefon",
       "altEnglish": [
-        "phone"
+        "phone",
+        "landline"
       ],
       "altTarget": [],
       "example": {
@@ -10949,7 +11835,9 @@
       "english": "internet",
       "difficulty": 1,
       "pronunciation": "das Internet",
-      "altEnglish": [],
+      "altEnglish": [
+        "the web"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Internet ist heute langsam.",
@@ -10963,7 +11851,9 @@
       "english": "email",
       "difficulty": 1,
       "pronunciation": "die E-Mail",
-      "altEnglish": [],
+      "altEnglish": [
+        "e-mail"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich schreibe dir eine E-Mail.",
@@ -10977,7 +11867,9 @@
       "english": "letter (mail)",
       "difficulty": 2,
       "pronunciation": "der Brief",
-      "altEnglish": [],
+      "altEnglish": [
+        "mail"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Brief kommt morgen.",
@@ -10992,7 +11884,8 @@
       "difficulty": 2,
       "pronunciation": "die Post",
       "altEnglish": [
-        "mail"
+        "mail",
+        "post"
       ],
       "altTarget": [],
       "example": {
@@ -11021,7 +11914,9 @@
       "english": "paper",
       "difficulty": 2,
       "pronunciation": "das Papier",
-      "altEnglish": [],
+      "altEnglish": [
+        "sheet of paper"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich brauche neues Papier.",
@@ -11053,7 +11948,8 @@
       "difficulty": 2,
       "pronunciation": "der Ordner",
       "altEnglish": [
-        "binder"
+        "binder",
+        "file"
       ],
       "altTarget": [],
       "example": {
@@ -11096,7 +11992,9 @@
       "english": "report",
       "difficulty": 2,
       "pronunciation": "der Bericht",
-      "altEnglish": [],
+      "altEnglish": [
+        "account"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Bericht muss bis Freitag fertig sein.",
@@ -11110,7 +12008,9 @@
       "english": "meeting",
       "difficulty": 2,
       "pronunciation": "die Besprechung",
-      "altEnglish": [],
+      "altEnglish": [
+        "gathering"
+      ],
       "altTarget": [
         "die Sitzung"
       ],
@@ -11127,7 +12027,8 @@
       "difficulty": 3,
       "pronunciation": "die Sitzung",
       "altEnglish": [
-        "meeting"
+        "meeting",
+        "sitting"
       ],
       "altTarget": [
         "die Besprechung"
@@ -11144,7 +12045,9 @@
       "english": "conference",
       "difficulty": 3,
       "pronunciation": "die Konferenz",
-      "altEnglish": [],
+      "altEnglish": [
+        "talk"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Konferenz findet in Wien statt.",
@@ -11158,7 +12061,9 @@
       "english": "appointment",
       "difficulty": 2,
       "pronunciation": "der Termin",
-      "altEnglish": [],
+      "altEnglish": [
+        "engagement"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe morgen einen Termin.",
@@ -11173,7 +12078,8 @@
       "difficulty": 2,
       "pronunciation": "der Vertrag",
       "altEnglish": [
-        "agreement"
+        "agreement",
+        "deal"
       ],
       "altTarget": [],
       "example": {
@@ -11189,7 +12095,8 @@
       "difficulty": 3,
       "pronunciation": "die Frist",
       "altEnglish": [
-        "due date"
+        "due date",
+        "time limit"
       ],
       "altTarget": [],
       "example": {
@@ -11204,7 +12111,9 @@
       "english": "project",
       "difficulty": 2,
       "pronunciation": "das Projekt",
-      "altEnglish": [],
+      "altEnglish": [
+        "scheme"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Projekt ist fast fertig.",
@@ -11220,7 +12129,8 @@
       "pronunciation": "die Aufgabe",
       "altEnglish": [
         "assignment",
-        "homework"
+        "homework",
+        "chore"
       ],
       "altTarget": [],
       "example": {
@@ -11237,7 +12147,8 @@
       "pronunciation": "das Ziel",
       "altEnglish": [
         "aim",
-        "objective"
+        "objective",
+        "target"
       ],
       "altTarget": [],
       "example": {
@@ -11252,7 +12163,9 @@
       "english": "idea",
       "difficulty": 1,
       "pronunciation": "die Idee",
-      "altEnglish": [],
+      "altEnglish": [
+        "notion"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das ist eine gute Idee!",
@@ -11266,7 +12179,9 @@
       "english": "plan",
       "difficulty": 2,
       "pronunciation": "der Plan",
-      "altEnglish": [],
+      "altEnglish": [
+        "scheme"
+      ],
       "altTarget": [],
       "example": {
         "de": "Hast du einen Plan?",
@@ -11280,7 +12195,9 @@
       "english": "presentation",
       "difficulty": 3,
       "pronunciation": "die Präsentation",
-      "altEnglish": [],
+      "altEnglish": [
+        "introduction"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Präsentation ist um drei.",
@@ -11296,7 +12213,8 @@
       "pronunciation": "das Gehalt",
       "altEnglish": [
         "wage",
-        "pay"
+        "pay",
+        "income"
       ],
       "altTarget": [],
       "example": {
@@ -11312,7 +12230,8 @@
       "difficulty": 1,
       "pronunciation": "die Pause",
       "altEnglish": [
-        "pause"
+        "pause",
+        "rest"
       ],
       "altTarget": [],
       "example": {
@@ -11328,7 +12247,8 @@
       "difficulty": 2,
       "pronunciation": "die Mittagspause",
       "altEnglish": [
-        "lunch"
+        "lunch",
+        "break"
       ],
       "altTarget": [],
       "example": {
@@ -11343,7 +12263,9 @@
       "english": "department",
       "difficulty": 3,
       "pronunciation": "die Abteilung",
-      "altEnglish": [],
+      "altEnglish": [
+        "division"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich arbeite in der Buchhaltung.",
@@ -11357,7 +12279,9 @@
       "english": "responsibility",
       "difficulty": 3,
       "pronunciation": "die Verantwortung",
-      "altEnglish": [],
+      "altEnglish": [
+        "liability"
+      ],
       "altTarget": [],
       "example": {
         "de": "Er trägt die Verantwortung.",
@@ -11386,7 +12310,8 @@
       "difficulty": 1,
       "pronunciation": "das Problem",
       "altEnglish": [
-        "issue"
+        "issue",
+        "trouble"
       ],
       "altTarget": [],
       "example": {
@@ -11401,7 +12326,9 @@
       "english": "solution",
       "difficulty": 2,
       "pronunciation": "die Lösung",
-      "altEnglish": [],
+      "altEnglish": [
+        "answer"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe eine Lösung gefunden.",
@@ -11416,7 +12343,8 @@
       "difficulty": 1,
       "pronunciation": "die Frage",
       "altEnglish": [
-        "query"
+        "query",
+        "enquiry"
       ],
       "altTarget": [],
       "example": {
@@ -11432,7 +12360,8 @@
       "difficulty": 1,
       "pronunciation": "die Antwort",
       "altEnglish": [
-        "reply"
+        "reply",
+        "response"
       ],
       "altTarget": [],
       "example": {
@@ -11448,7 +12377,8 @@
       "difficulty": 2,
       "pronunciation": "die Information",
       "altEnglish": [
-        "info"
+        "info",
+        "details"
       ],
       "altTarget": [],
       "example": {
@@ -11463,7 +12393,9 @@
       "english": "message",
       "difficulty": 2,
       "pronunciation": "die Nachricht",
-      "altEnglish": [],
+      "altEnglish": [
+        "note"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe eine Nachricht für dich.",
@@ -11477,7 +12409,9 @@
       "english": "contact",
       "difficulty": 2,
       "pronunciation": "der Kontakt",
-      "altEnglish": [],
+      "altEnglish": [
+        "contacts"
+      ],
       "altTarget": [],
       "example": {
         "de": "Bleiben wir in Kontakt!",
@@ -11492,7 +12426,8 @@
       "difficulty": 3,
       "pronunciation": "die Zusammenarbeit",
       "altEnglish": [
-        "collaboration"
+        "collaboration",
+        "teamwork"
       ],
       "altTarget": [],
       "example": {
@@ -11507,7 +12442,9 @@
       "english": "team",
       "difficulty": 1,
       "pronunciation": "das Team",
-      "altEnglish": [],
+      "altEnglish": [
+        "crew"
+      ],
       "altTarget": [
         "die Mannschaft"
       ],
@@ -11523,7 +12460,9 @@
       "english": "group",
       "difficulty": 2,
       "pronunciation": "die Gruppe",
-      "altEnglish": [],
+      "altEnglish": [
+        "band"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Gruppe lernt zusammen.",
@@ -11539,7 +12478,8 @@
       "pronunciation": "die Stelle",
       "altEnglish": [
         "job",
-        "post"
+        "post",
+        "vacancy"
       ],
       "altTarget": [
         "der Job"
@@ -11557,7 +12497,8 @@
       "difficulty": 3,
       "pronunciation": "der Lebenslauf",
       "altEnglish": [
-        "resume"
+        "resume",
+        "curriculum vitae"
       ],
       "altTarget": [],
       "example": {
@@ -11589,7 +12530,8 @@
       "difficulty": 3,
       "pronunciation": "das Unternehmen",
       "altEnglish": [
-        "firm"
+        "firm",
+        "enterprise"
       ],
       "altTarget": [
         "die Firma"
@@ -11623,7 +12565,9 @@
       "english": "success",
       "difficulty": 2,
       "pronunciation": "der Erfolg",
-      "altEnglish": [],
+      "altEnglish": [
+        "hit"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das war ein großer Erfolg.",
@@ -11638,7 +12582,8 @@
       "difficulty": 2,
       "pronunciation": "der Fehler",
       "altEnglish": [
-        "error"
+        "error",
+        "fault"
       ],
       "altTarget": [],
       "example": {
@@ -11654,7 +12599,8 @@
       "difficulty": 3,
       "pronunciation": "die Kopie",
       "altEnglish": [
-        "duplicate"
+        "duplicate",
+        "replica"
       ],
       "altTarget": [],
       "example": {
@@ -11670,7 +12616,8 @@
       "difficulty": 3,
       "pronunciation": "die Unterlagen",
       "altEnglish": [
-        "papers"
+        "papers",
+        "documentation"
       ],
       "altTarget": [],
       "example": {
@@ -11701,7 +12648,8 @@
       "pronunciation": "die Klasse",
       "altEnglish": [
         "lesson",
-        "year"
+        "year",
+        "form"
       ],
       "altTarget": [],
       "example": {
@@ -11716,7 +12664,9 @@
       "english": "classroom",
       "difficulty": 2,
       "pronunciation": "das Klassenzimmer",
-      "altEnglish": [],
+      "altEnglish": [
+        "class"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Klassenzimmer ist groß.",
@@ -11731,7 +12681,8 @@
       "difficulty": 2,
       "pronunciation": "das Heft",
       "altEnglish": [
-        "notebook"
+        "notebook",
+        "notepad"
       ],
       "altTarget": [],
       "example": {
@@ -11775,7 +12726,8 @@
       "difficulty": 2,
       "pronunciation": "die Prüfung",
       "altEnglish": [
-        "test"
+        "test",
+        "examination"
       ],
       "altTarget": [
         "der Test"
@@ -11793,7 +12745,8 @@
       "difficulty": 2,
       "pronunciation": "die Note",
       "altEnglish": [
-        "mark"
+        "mark",
+        "score"
       ],
       "altTarget": [],
       "example": {
@@ -11808,7 +12761,9 @@
       "english": "homework",
       "difficulty": 2,
       "pronunciation": "die Hausaufgabe",
-      "altEnglish": [],
+      "altEnglish": [
+        "assignment"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Hausaufgabe ist fertig.",
@@ -11823,7 +12778,8 @@
       "difficulty": 2,
       "pronunciation": "der Test",
       "altEnglish": [
-        "exam"
+        "exam",
+        "quiz"
       ],
       "altTarget": [
         "die Prüfung"
@@ -11870,7 +12826,9 @@
       "english": "language",
       "difficulty": 1,
       "pronunciation": "die Sprache",
-      "altEnglish": [],
+      "altEnglish": [
+        "tongue"
+      ],
       "altTarget": [],
       "example": {
         "de": "Deutsch ist meine Sprache.",
@@ -11884,7 +12842,9 @@
       "english": "word",
       "difficulty": 1,
       "pronunciation": "das Wort",
-      "altEnglish": [],
+      "altEnglish": [
+        "term"
+      ],
       "altTarget": [],
       "example": {
         "de": "Was bedeutet dieses Wort?",
@@ -11898,7 +12858,9 @@
       "english": "sentence",
       "difficulty": 2,
       "pronunciation": "der Satz",
-      "altEnglish": [],
+      "altEnglish": [
+        "phrase"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Satz ist zu lang.",
@@ -11912,7 +12874,9 @@
       "english": "text",
       "difficulty": 2,
       "pronunciation": "der Text",
-      "altEnglish": [],
+      "altEnglish": [
+        "passage"
+      ],
       "altTarget": [],
       "example": {
         "de": "Lies den Text bitte vor.",
@@ -11926,7 +12890,9 @@
       "english": "exercise",
       "difficulty": 2,
       "pronunciation": "die Übung",
-      "altEnglish": [],
+      "altEnglish": [
+        "drill"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Übung ist schwer.",
@@ -11942,7 +12908,8 @@
       "pronunciation": "der Unterricht",
       "altEnglish": [
         "teaching",
-        "classes"
+        "classes",
+        "tuition"
       ],
       "altTarget": [],
       "example": {
@@ -11957,7 +12924,9 @@
       "english": "topic",
       "difficulty": 2,
       "pronunciation": "das Thema",
-      "altEnglish": [],
+      "altEnglish": [
+        "theme"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Thema ist sehr interessant.",
@@ -11972,7 +12941,8 @@
       "difficulty": 2,
       "pronunciation": "die Geschichte",
       "altEnglish": [
-        "story"
+        "story",
+        "tale"
       ],
       "altTarget": [],
       "example": {
@@ -11987,7 +12957,9 @@
       "english": "subject (school)",
       "difficulty": 2,
       "pronunciation": "das Fach",
-      "altEnglish": [],
+      "altEnglish": [
+        "discipline"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mein Lieblingsfach ist Mathe.",
@@ -12001,7 +12973,9 @@
       "english": "course",
       "difficulty": 2,
       "pronunciation": "der Kurs",
-      "altEnglish": [],
+      "altEnglish": [
+        "class"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich besuche einen Deutschkurs.",
@@ -12015,7 +12989,9 @@
       "english": "knowledge",
       "difficulty": 3,
       "pronunciation": "das Wissen",
-      "altEnglish": [],
+      "altEnglish": [
+        "understanding"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wissen ist Macht.",
@@ -12030,7 +13006,8 @@
       "difficulty": 3,
       "pronunciation": "die Bildung",
       "altEnglish": [
-        "schooling"
+        "schooling",
+        "upbringing"
       ],
       "altTarget": [],
       "example": {
@@ -12046,7 +13023,8 @@
       "difficulty": 2,
       "pronunciation": "das Beispiel",
       "altEnglish": [
-        "instance"
+        "instance",
+        "sample"
       ],
       "altTarget": [],
       "example": {
@@ -12061,7 +13039,9 @@
       "english": "rule",
       "difficulty": 2,
       "pronunciation": "die Regel",
-      "altEnglish": [],
+      "altEnglish": [
+        "regulation"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das ist eine einfache Regel.",
@@ -12089,7 +13069,9 @@
       "english": "pronunciation",
       "difficulty": 3,
       "pronunciation": "die Aussprache",
-      "altEnglish": [],
+      "altEnglish": [
+        "accent"
+      ],
       "altTarget": [],
       "example": {
         "de": "Deine Aussprache ist gut.",
@@ -12104,7 +13086,8 @@
       "difficulty": 3,
       "pronunciation": "die Lektion",
       "altEnglish": [
-        "class"
+        "class",
+        "lecture"
       ],
       "altTarget": [],
       "example": {
@@ -12133,7 +13116,9 @@
       "english": "number",
       "difficulty": 2,
       "pronunciation": "die Zahl",
-      "altEnglish": [],
+      "altEnglish": [
+        "figure"
+      ],
       "altTarget": [],
       "example": {
         "de": "Welche Zahl ist das?",
@@ -12162,7 +13147,8 @@
       "difficulty": 3,
       "pronunciation": "die Bedeutung",
       "altEnglish": [
-        "sense"
+        "sense",
+        "significance"
       ],
       "altTarget": [],
       "example": {
@@ -12178,7 +13164,8 @@
       "difficulty": 3,
       "pronunciation": "der Wortschatz",
       "altEnglish": [
-        "vocab"
+        "vocab",
+        "word list"
       ],
       "altTarget": [],
       "example": {
@@ -12194,7 +13181,8 @@
       "difficulty": 1,
       "pronunciation": "der Sport",
       "altEnglish": [
-        "sports"
+        "sports",
+        "exercise"
       ],
       "altTarget": [],
       "example": {
@@ -12210,7 +13198,8 @@
       "difficulty": 2,
       "pronunciation": "das Training",
       "altEnglish": [
-        "practice"
+        "practice",
+        "workout"
       ],
       "altTarget": [],
       "example": {
@@ -12228,7 +13217,8 @@
       "altEnglish": [
         "fitness centre",
         "fitness center",
-        "fitness studio"
+        "fitness studio",
+        "health club"
       ],
       "altTarget": [],
       "example": {
@@ -12258,7 +13248,8 @@
       "difficulty": 1,
       "pronunciation": "das Spiel",
       "altEnglish": [
-        "match"
+        "match",
+        "play"
       ],
       "altTarget": [],
       "example": {
@@ -12290,7 +13281,8 @@
       "difficulty": 2,
       "pronunciation": "das Tor",
       "altEnglish": [
-        "gate"
+        "gate",
+        "net"
       ],
       "altTarget": [],
       "example": {
@@ -12306,7 +13298,8 @@
       "difficulty": 3,
       "pronunciation": "der Sieg",
       "altEnglish": [
-        "win"
+        "win",
+        "triumph"
       ],
       "altTarget": [],
       "example": {
@@ -12321,7 +13314,9 @@
       "english": "team",
       "difficulty": 2,
       "pronunciation": "die Mannschaft",
-      "altEnglish": [],
+      "altEnglish": [
+        "crew"
+      ],
       "altTarget": [
         "das Team"
       ],
@@ -12338,7 +13333,8 @@
       "difficulty": 2,
       "pronunciation": "der Trainer",
       "altEnglish": [
-        "coach"
+        "coach",
+        "manager"
       ],
       "altTarget": [],
       "example": {
@@ -12354,7 +13350,8 @@
       "difficulty": 3,
       "pronunciation": "die Trainerin",
       "altEnglish": [
-        "coach"
+        "coach",
+        "manager"
       ],
       "altTarget": [],
       "example": {
@@ -12369,7 +13366,9 @@
       "english": "weight",
       "difficulty": 2,
       "pronunciation": "das Gewicht",
-      "altEnglish": [],
+      "altEnglish": [
+        "burden"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich verliere Gewicht.",
@@ -12384,7 +13383,8 @@
       "difficulty": 2,
       "pronunciation": "die Kraft",
       "altEnglish": [
-        "power"
+        "power",
+        "force"
       ],
       "altTarget": [],
       "example": {
@@ -12400,7 +13400,8 @@
       "difficulty": 2,
       "pronunciation": "die Runde",
       "altEnglish": [
-        "round"
+        "round",
+        "circuit"
       ],
       "altTarget": [],
       "example": {
@@ -12416,7 +13417,8 @@
       "difficulty": 3,
       "pronunciation": "der Schweiß",
       "altEnglish": [
-        "perspiration"
+        "perspiration",
+        "sweating"
       ],
       "altTarget": [],
       "example": {
@@ -12446,7 +13448,8 @@
       "difficulty": 3,
       "pronunciation": "die Kondition",
       "altEnglish": [
-        "stamina"
+        "stamina",
+        "condition"
       ],
       "altTarget": [],
       "example": {
@@ -12477,7 +13480,9 @@
       "english": "ski",
       "difficulty": 3,
       "pronunciation": "der Ski",
-      "altEnglish": [],
+      "altEnglish": [
+        "skiing"
+      ],
       "altTarget": [],
       "example": {
         "de": "Im Winter fahren wir Ski.",
@@ -12506,7 +13511,8 @@
       "difficulty": 3,
       "pronunciation": "die Wanderung",
       "altEnglish": [
-        "hiking"
+        "hiking",
+        "ramble"
       ],
       "altTarget": [],
       "example": {
@@ -12522,7 +13528,8 @@
       "difficulty": 2,
       "pronunciation": "die Bewegung",
       "altEnglish": [
-        "motion"
+        "motion",
+        "exercise"
       ],
       "altTarget": [],
       "example": {
@@ -12538,7 +13545,8 @@
       "difficulty": 3,
       "pronunciation": "der Wettkampf",
       "altEnglish": [
-        "contest"
+        "contest",
+        "tournament"
       ],
       "altTarget": [],
       "example": {
@@ -12553,7 +13561,9 @@
       "english": "dumbbell",
       "difficulty": 3,
       "pronunciation": "die Hantel",
-      "altEnglish": [],
+      "altEnglish": [
+        "weight"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich hebe Hanteln im Fitnessstudio.",
@@ -12567,7 +13577,9 @@
       "english": "stadium",
       "difficulty": 2,
       "pronunciation": "das Stadion",
-      "altEnglish": [],
+      "altEnglish": [
+        "arena"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Stadion ist voll.",
@@ -12583,7 +13595,8 @@
       "pronunciation": "der Sportplatz",
       "altEnglish": [
         "sports field",
-        "playing field"
+        "playing field",
+        "pitch"
       ],
       "altTarget": [],
       "example": {
@@ -12598,7 +13611,9 @@
       "english": "smartphone",
       "difficulty": 2,
       "pronunciation": "das Smartphone",
-      "altEnglish": [],
+      "altEnglish": [
+        "phone"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mein Smartphone hat einen großen Bildschirm.",
@@ -12613,7 +13628,8 @@
       "difficulty": 2,
       "pronunciation": "die App",
       "altEnglish": [
-        "application"
+        "application",
+        "program"
       ],
       "altTarget": [],
       "example": {
@@ -12630,7 +13646,8 @@
       "pronunciation": "die Webseite",
       "altEnglish": [
         "web site",
-        "site"
+        "site",
+        "web page"
       ],
       "altTarget": [],
       "example": {
@@ -12645,7 +13662,9 @@
       "english": "password",
       "difficulty": 3,
       "pronunciation": "das Passwort",
-      "altEnglish": [],
+      "altEnglish": [
+        "passcode"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe mein Passwort vergessen.",
@@ -12659,8 +13678,12 @@
       "english": "battery",
       "difficulty": 2,
       "pronunciation": "der Akku",
-      "altEnglish": [],
-      "altTarget": [],
+      "altEnglish": [
+        "rechargeable battery"
+      ],
+      "altTarget": [
+        "die Batterie"
+      ],
       "example": {
         "de": "Der Akku ist fast leer.",
         "en": "The battery is almost empty."
@@ -12689,7 +13712,8 @@
       "pronunciation": "das Foto",
       "altEnglish": [
         "picture",
-        "photograph"
+        "photograph",
+        "snap"
       ],
       "altTarget": [
         "das Bild"
@@ -12706,7 +13730,9 @@
       "english": "camera",
       "difficulty": 2,
       "pronunciation": "die Kamera",
-      "altEnglish": [],
+      "altEnglish": [
+        "video camera"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Kamera ist sehr gut.",
@@ -12720,7 +13746,9 @@
       "english": "video",
       "difficulty": 2,
       "pronunciation": "das Video",
-      "altEnglish": [],
+      "altEnglish": [
+        "clip"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich schaue ein Video auf dem Handy.",
@@ -12784,7 +13812,9 @@
       "english": "song",
       "difficulty": 2,
       "pronunciation": "das Lied",
-      "altEnglish": [],
+      "altEnglish": [
+        "ballad"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Lied kenne ich.",
@@ -12815,7 +13845,9 @@
       "english": "phone call",
       "difficulty": 2,
       "pronunciation": "der Anruf",
-      "altEnglish": [],
+      "altEnglish": [
+        "call"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich bekomme einen Anruf.",
@@ -12829,7 +13861,9 @@
       "english": "phone number",
       "difficulty": 2,
       "pronunciation": "die Telefonnummer",
-      "altEnglish": [],
+      "altEnglish": [
+        "telephone number"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wie ist deine Telefonnummer?",
@@ -12873,7 +13907,9 @@
       "english": "download",
       "difficulty": 3,
       "pronunciation": "der Download",
-      "altEnglish": [],
+      "altEnglish": [
+        "download file"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Download dauert lange.",
@@ -12888,7 +13924,8 @@
       "difficulty": 2,
       "pronunciation": "das Programm",
       "altEnglish": [
-        "programme"
+        "programme",
+        "schedule"
       ],
       "altTarget": [],
       "example": {
@@ -12903,7 +13940,9 @@
       "english": "chat",
       "difficulty": 3,
       "pronunciation": "der Chat",
-      "altEnglish": [],
+      "altEnglish": [
+        "conversation"
+      ],
       "altTarget": [],
       "example": {
         "de": "Wir schreiben im Chat.",
@@ -12917,7 +13956,9 @@
       "english": "wifi",
       "difficulty": 2,
       "pronunciation": "das WLAN",
-      "altEnglish": [],
+      "altEnglish": [
+        "wireless"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das WLAN funktioniert nicht.",
@@ -12932,7 +13973,8 @@
       "difficulty": 2,
       "pronunciation": "der Bildschirm",
       "altEnglish": [
-        "display"
+        "display",
+        "monitor"
       ],
       "altTarget": [],
       "example": {
@@ -12961,7 +14003,9 @@
       "english": "keyboard",
       "difficulty": 3,
       "pronunciation": "die Tastatur",
-      "altEnglish": [],
+      "altEnglish": [
+        "keypad"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Tastatur ist sehr leise.",
@@ -12975,7 +14019,9 @@
       "english": "monitor",
       "difficulty": 3,
       "pronunciation": "der Monitor",
-      "altEnglish": [],
+      "altEnglish": [
+        "display"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Monitor ist neu.",
@@ -12989,7 +14035,9 @@
       "english": "sound",
       "difficulty": 3,
       "pronunciation": "der Ton",
-      "altEnglish": [],
+      "altEnglish": [
+        "noise"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Ton ist zu leise.",
@@ -13003,7 +14051,9 @@
       "english": "voice",
       "difficulty": 2,
       "pronunciation": "die Stimme",
-      "altEnglish": [],
+      "altEnglish": [
+        "vote"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich erkenne seine Stimme.",
@@ -13018,7 +14068,8 @@
       "difficulty": 3,
       "pronunciation": "die Taste",
       "altEnglish": [
-        "button"
+        "button",
+        "keystroke"
       ],
       "altTarget": [],
       "example": {
@@ -13033,7 +14084,9 @@
       "english": "television",
       "difficulty": 2,
       "pronunciation": "das Fernsehen",
-      "altEnglish": [],
+      "altEnglish": [
+        "telly"
+      ],
       "altTarget": [],
       "example": {
         "de": "Am Abend schauen wir Fernsehen.",
@@ -13047,7 +14100,9 @@
       "english": "newspaper",
       "difficulty": 2,
       "pronunciation": "die Zeitung",
-      "altEnglish": [],
+      "altEnglish": [
+        "paper"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich lese die Zeitung am Morgen.",
@@ -13061,7 +14116,9 @@
       "english": "magazine",
       "difficulty": 3,
       "pronunciation": "das Magazin",
-      "altEnglish": [],
+      "altEnglish": [
+        "journal"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Magazin hat schöne Fotos.",
@@ -13077,7 +14134,8 @@
       "pronunciation": "die Freude",
       "altEnglish": [
         "delight",
-        "pleasure"
+        "pleasure",
+        "happiness"
       ],
       "altTarget": [],
       "example": {
@@ -13092,7 +14150,9 @@
       "english": "love",
       "difficulty": 1,
       "pronunciation": "die Liebe",
-      "altEnglish": [],
+      "altEnglish": [
+        "affection"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Liebe ist stark.",
@@ -13107,7 +14167,8 @@
       "difficulty": 2,
       "pronunciation": "die Angst",
       "altEnglish": [
-        "anxiety"
+        "anxiety",
+        "dread"
       ],
       "altTarget": [],
       "example": {
@@ -13123,7 +14184,8 @@
       "difficulty": 3,
       "pronunciation": "die Wut",
       "altEnglish": [
-        "rage"
+        "rage",
+        "fury"
       ],
       "altTarget": [],
       "example": {
@@ -13157,7 +14219,8 @@
       "pronunciation": "das Glück",
       "altEnglish": [
         "happiness",
-        "fortune"
+        "fortune",
+        "chance"
       ],
       "altTarget": [],
       "example": {
@@ -13172,7 +14235,9 @@
       "english": "stress",
       "difficulty": 2,
       "pronunciation": "der Stress",
-      "altEnglish": [],
+      "altEnglish": [
+        "pressure"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe viel Stress.",
@@ -13188,7 +14253,8 @@
       "pronunciation": "die Sorge",
       "altEnglish": [
         "concern",
-        "care"
+        "care",
+        "anxiety"
       ],
       "altTarget": [],
       "example": {
@@ -13205,7 +14271,8 @@
       "pronunciation": "die Laune",
       "altEnglish": [
         "humour",
-        "humor"
+        "humor",
+        "temper"
       ],
       "altTarget": [],
       "example": {
@@ -13220,7 +14287,9 @@
       "english": "hope",
       "difficulty": 2,
       "pronunciation": "die Hoffnung",
-      "altEnglish": [],
+      "altEnglish": [
+        "expectation"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe Hoffnung.",
@@ -13234,7 +14303,9 @@
       "english": "dream",
       "difficulty": 2,
       "pronunciation": "der Traum",
-      "altEnglish": [],
+      "altEnglish": [
+        "daydream"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mein Traum ist ein eigenes Haus.",
@@ -13248,7 +14319,9 @@
       "english": "patience",
       "difficulty": 3,
       "pronunciation": "die Geduld",
-      "altEnglish": [],
+      "altEnglish": [
+        "tolerance"
+      ],
       "altTarget": [],
       "example": {
         "de": "Hab bitte Geduld.",
@@ -13263,7 +14336,8 @@
       "difficulty": 2,
       "pronunciation": "das Gefühl",
       "altEnglish": [
-        "sensation"
+        "sensation",
+        "sentiment"
       ],
       "altTarget": [],
       "example": {
@@ -13279,7 +14353,8 @@
       "difficulty": 2,
       "pronunciation": "die Meinung",
       "altEnglish": [
-        "view"
+        "view",
+        "viewpoint"
       ],
       "altTarget": [],
       "example": {
@@ -13294,7 +14369,9 @@
       "english": "wish",
       "difficulty": 2,
       "pronunciation": "der Wunsch",
-      "altEnglish": [],
+      "altEnglish": [
+        "longing"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mein größter Wunsch ist Gesundheit.",
@@ -13326,7 +14403,8 @@
       "pronunciation": "die Ruhe",
       "altEnglish": [
         "quiet",
-        "rest"
+        "rest",
+        "calm"
       ],
       "altTarget": [],
       "example": {
@@ -13342,7 +14420,8 @@
       "difficulty": 3,
       "pronunciation": "die Lust",
       "altEnglish": [
-        "enjoyment"
+        "enjoyment",
+        "pleasure"
       ],
       "altTarget": [],
       "example": {
@@ -13358,7 +14437,8 @@
       "difficulty": 3,
       "pronunciation": "die Langeweile",
       "altEnglish": [
-        "tedium"
+        "tedium",
+        "dullness"
       ],
       "altTarget": [],
       "example": {
@@ -13373,7 +14453,9 @@
       "english": "animal",
       "difficulty": 1,
       "pronunciation": "das Tier",
-      "altEnglish": [],
+      "altEnglish": [
+        "beast"
+      ],
       "altTarget": [],
       "example": {
         "de": "Hast du ein Tier?",
@@ -13387,7 +14469,9 @@
       "english": "dog",
       "difficulty": 1,
       "pronunciation": "der Hund",
-      "altEnglish": [],
+      "altEnglish": [
+        "hound"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Hund bellt laut.",
@@ -13415,7 +14499,9 @@
       "english": "horse",
       "difficulty": 2,
       "pronunciation": "das Pferd",
-      "altEnglish": [],
+      "altEnglish": [
+        "steed"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Pferd läuft schnell.",
@@ -13429,7 +14515,9 @@
       "english": "cow",
       "difficulty": 2,
       "pronunciation": "die Kuh",
-      "altEnglish": [],
+      "altEnglish": [
+        "cattle"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Kuh gibt Milch.",
@@ -13443,7 +14531,9 @@
       "english": "pig",
       "difficulty": 2,
       "pronunciation": "das Schwein",
-      "altEnglish": [],
+      "altEnglish": [
+        "hog"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Schwein im Stall ist groß.",
@@ -13458,7 +14548,8 @@
       "difficulty": 2,
       "pronunciation": "das Huhn",
       "altEnglish": [
-        "hen"
+        "hen",
+        "chook"
       ],
       "altTarget": [
         "das Hendl"
@@ -13475,7 +14566,9 @@
       "english": "bird",
       "difficulty": 1,
       "pronunciation": "der Vogel",
-      "altEnglish": [],
+      "altEnglish": [
+        "songbird"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ein Vogel singt im Baum.",
@@ -13519,7 +14612,9 @@
       "english": "fly (insect)",
       "difficulty": 3,
       "pronunciation": "die Fliege",
-      "altEnglish": [],
+      "altEnglish": [
+        "housefly"
+      ],
       "altTarget": [],
       "example": {
         "de": "Eine Fliege sitzt auf dem Fenster.",
@@ -13534,7 +14629,8 @@
       "difficulty": 2,
       "pronunciation": "die Schlange",
       "altEnglish": [
-        "queue"
+        "queue",
+        "serpent"
       ],
       "altTarget": [],
       "example": {
@@ -13577,7 +14673,9 @@
       "english": "fox",
       "difficulty": 3,
       "pronunciation": "der Fuchs",
-      "altEnglish": [],
+      "altEnglish": [
+        "vixen"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Fuchs ist schnell.",
@@ -13605,7 +14703,9 @@
       "english": "rabbit",
       "difficulty": 2,
       "pronunciation": "das Kaninchen",
-      "altEnglish": [],
+      "altEnglish": [
+        "bunny"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Kaninchen frisst Karotten.",
@@ -13633,7 +14733,9 @@
       "english": "butterfly",
       "difficulty": 3,
       "pronunciation": "der Schmetterling",
-      "altEnglish": [],
+      "altEnglish": [
+        "moth"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ein Schmetterling sitzt auf der Blume.",
@@ -13661,7 +14763,9 @@
       "english": "monkey",
       "difficulty": 3,
       "pronunciation": "der Affe",
-      "altEnglish": [],
+      "altEnglish": [
+        "ape"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Affe klettert auf den Baum.",
@@ -13675,7 +14779,9 @@
       "english": "lion",
       "difficulty": 3,
       "pronunciation": "der Löwe",
-      "altEnglish": [],
+      "altEnglish": [
+        "lioness"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Löwe ist der König der Tiere.",
@@ -13690,7 +14796,8 @@
       "difficulty": 1,
       "pronunciation": "gut",
       "altEnglish": [
-        "well"
+        "well",
+        "okay"
       ],
       "altTarget": [],
       "example": {
@@ -13705,7 +14812,9 @@
       "english": "bad",
       "difficulty": 1,
       "pronunciation": "schlecht",
-      "altEnglish": [],
+      "altEnglish": [
+        "poor"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Wetter ist schlecht.",
@@ -13721,7 +14830,8 @@
       "pronunciation": "groß",
       "altEnglish": [
         "tall",
-        "large"
+        "large",
+        "great"
       ],
       "altTarget": [],
       "example": {
@@ -13736,7 +14846,9 @@
       "english": "small",
       "difficulty": 1,
       "pronunciation": "klein",
-      "altEnglish": [],
+      "altEnglish": [
+        "tiny"
+      ],
       "altTarget": [],
       "example": {
         "de": "Mein Zimmer ist klein.",
@@ -13751,7 +14863,8 @@
       "difficulty": 1,
       "pronunciation": "alt",
       "altEnglish": [
-        "elderly"
+        "elderly",
+        "aged"
       ],
       "altTarget": [],
       "example": {
@@ -13766,7 +14879,9 @@
       "english": "new",
       "difficulty": 1,
       "pronunciation": "neu",
-      "altEnglish": [],
+      "altEnglish": [
+        "recent"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich habe ein neues Auto.",
@@ -13780,7 +14895,9 @@
       "english": "young",
       "difficulty": 1,
       "pronunciation": "jung",
-      "altEnglish": [],
+      "altEnglish": [
+        "youthful"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Kinder sind noch jung.",
@@ -13797,7 +14914,8 @@
       "altEnglish": [
         "nice",
         "pretty",
-        "lovely"
+        "lovely",
+        "good-looking"
       ],
       "altTarget": [],
       "example": {
@@ -13812,7 +14930,9 @@
       "english": "ugly",
       "difficulty": 3,
       "pronunciation": "hässlich",
-      "altEnglish": [],
+      "altEnglish": [
+        "unattractive"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Tasse ist hässlich.",
@@ -13826,7 +14946,9 @@
       "english": "bright",
       "difficulty": 2,
       "pronunciation": "hell",
-      "altEnglish": [],
+      "altEnglish": [
+        "clear"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Zimmer ist sehr hell.",
@@ -13840,7 +14962,9 @@
       "english": "dark",
       "difficulty": 2,
       "pronunciation": "dunkel",
-      "altEnglish": [],
+      "altEnglish": [
+        "dim"
+      ],
       "altTarget": [],
       "example": {
         "de": "Es ist schon dunkel.",
@@ -13854,7 +14978,9 @@
       "english": "warm",
       "difficulty": 1,
       "pronunciation": "warm",
-      "altEnglish": [],
+      "altEnglish": [
+        "mild"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Suppe ist warm.",
@@ -13868,7 +14994,9 @@
       "english": "cold",
       "difficulty": 1,
       "pronunciation": "kalt",
-      "altEnglish": [],
+      "altEnglish": [
+        "chilly"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Wasser ist kalt.",
@@ -13882,7 +15010,9 @@
       "english": "hot",
       "difficulty": 2,
       "pronunciation": "heiß",
-      "altEnglish": [],
+      "altEnglish": [
+        "burning"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Tee ist heiß.",
@@ -13896,7 +15026,9 @@
       "english": "cool",
       "difficulty": 2,
       "pronunciation": "kühl",
-      "altEnglish": [],
+      "altEnglish": [
+        "chilly"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Keller ist kühl.",
@@ -13911,7 +15043,8 @@
       "difficulty": 2,
       "pronunciation": "nass",
       "altEnglish": [
-        "damp"
+        "damp",
+        "soaked"
       ],
       "altTarget": [],
       "example": {
@@ -13926,7 +15059,9 @@
       "english": "dry",
       "difficulty": 2,
       "pronunciation": "trocken",
-      "altEnglish": [],
+      "altEnglish": [
+        "arid"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Wäsche ist trocken.",
@@ -13940,7 +15075,9 @@
       "english": "clean",
       "difficulty": 2,
       "pronunciation": "sauber",
-      "altEnglish": [],
+      "altEnglish": [
+        "spotless"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Bad ist sauber.",
@@ -13954,7 +15091,9 @@
       "english": "dirty",
       "difficulty": 2,
       "pronunciation": "schmutzig",
-      "altEnglish": [],
+      "altEnglish": [
+        "grubby"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Hose ist schmutzig.",
@@ -13969,7 +15108,8 @@
       "difficulty": 2,
       "pronunciation": "laut",
       "altEnglish": [
-        "noisy"
+        "noisy",
+        "rowdy"
       ],
       "altTarget": [],
       "example": {
@@ -13985,7 +15125,8 @@
       "difficulty": 2,
       "pronunciation": "leise",
       "altEnglish": [
-        "silent"
+        "silent",
+        "hushed"
       ],
       "altTarget": [],
       "example": {
@@ -14001,7 +15142,8 @@
       "difficulty": 2,
       "pronunciation": "leicht",
       "altEnglish": [
-        "easy"
+        "easy",
+        "mild"
       ],
       "altTarget": [],
       "example": {
@@ -14017,7 +15159,8 @@
       "difficulty": 2,
       "pronunciation": "schwer",
       "altEnglish": [
-        "difficult"
+        "difficult",
+        "weighty"
       ],
       "altTarget": [],
       "example": {
@@ -14033,7 +15176,8 @@
       "difficulty": 1,
       "pronunciation": "einfach",
       "altEnglish": [
-        "easy"
+        "easy",
+        "effortless"
       ],
       "altTarget": [],
       "example": {
@@ -14049,7 +15193,8 @@
       "difficulty": 2,
       "pronunciation": "schwierig",
       "altEnglish": [
-        "hard"
+        "hard",
+        "tough"
       ],
       "altTarget": [
         "schwer"
@@ -14067,7 +15212,8 @@
       "difficulty": 2,
       "pronunciation": "teuer",
       "altEnglish": [
-        "dear"
+        "dear",
+        "costly"
       ],
       "altTarget": [],
       "example": {
@@ -14103,7 +15249,8 @@
       "pronunciation": "günstig",
       "altEnglish": [
         "cheap",
-        "inexpensive"
+        "inexpensive",
+        "good value"
       ],
       "altTarget": [
         "billig"
@@ -14121,7 +15268,8 @@
       "difficulty": 3,
       "pronunciation": "reich",
       "altEnglish": [
-        "wealthy"
+        "wealthy",
+        "affluent"
       ],
       "altTarget": [],
       "example": {
@@ -14136,7 +15284,9 @@
       "english": "poor",
       "difficulty": 3,
       "pronunciation": "arm",
-      "altEnglish": [],
+      "altEnglish": [
+        "needy"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Mann ist arm.",
@@ -14152,7 +15302,8 @@
       "pronunciation": "lustig",
       "altEnglish": [
         "amusing",
-        "fun"
+        "fun",
+        "comical"
       ],
       "altTarget": [],
       "example": {
@@ -14168,7 +15319,8 @@
       "difficulty": 2,
       "pronunciation": "interessant",
       "altEnglish": [
-        "fascinating"
+        "fascinating",
+        "intriguing"
       ],
       "altTarget": [],
       "example": {
@@ -14184,7 +15336,8 @@
       "difficulty": 3,
       "pronunciation": "langweilig",
       "altEnglish": [
-        "dull"
+        "dull",
+        "tedious"
       ],
       "altTarget": [],
       "example": {
@@ -14200,7 +15353,8 @@
       "difficulty": 1,
       "pronunciation": "wichtig",
       "altEnglish": [
-        "significant"
+        "significant",
+        "major"
       ],
       "altTarget": [],
       "example": {
@@ -14216,7 +15370,8 @@
       "difficulty": 1,
       "pronunciation": "richtig",
       "altEnglish": [
-        "right"
+        "right",
+        "proper"
       ],
       "altTarget": [],
       "example": {
@@ -14233,7 +15388,8 @@
       "pronunciation": "falsch",
       "altEnglish": [
         "incorrect",
-        "false"
+        "false",
+        "mistaken"
       ],
       "altTarget": [],
       "example": {
@@ -14250,7 +15406,8 @@
       "pronunciation": "frei",
       "altEnglish": [
         "vacant",
-        "available"
+        "available",
+        "unoccupied"
       ],
       "altTarget": [],
       "example": {
@@ -14266,7 +15423,8 @@
       "difficulty": 2,
       "pronunciation": "besetzt",
       "altEnglish": [
-        "busy"
+        "busy",
+        "engaged"
       ],
       "altTarget": [],
       "example": {
@@ -14281,7 +15439,9 @@
       "english": "open",
       "difficulty": 2,
       "pronunciation": "offen",
-      "altEnglish": [],
+      "altEnglish": [
+        "unlocked"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Geschäft ist offen.",
@@ -14315,7 +15475,8 @@
       "pronunciation": "fertig",
       "altEnglish": [
         "done",
-        "ready"
+        "ready",
+        "complete"
       ],
       "altTarget": [],
       "example": {
@@ -14331,7 +15492,8 @@
       "difficulty": 2,
       "pronunciation": "bereit",
       "altEnglish": [
-        "prepared"
+        "prepared",
+        "set"
       ],
       "altTarget": [],
       "example": {
@@ -14346,7 +15508,9 @@
       "english": "tired",
       "difficulty": 1,
       "pronunciation": "müde",
-      "altEnglish": [],
+      "altEnglish": [
+        "weary"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich bin sehr müde.",
@@ -14360,7 +15524,9 @@
       "english": "hungry",
       "difficulty": 2,
       "pronunciation": "hungrig",
-      "altEnglish": [],
+      "altEnglish": [
+        "starving"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Kinder sind hungrig.",
@@ -14374,7 +15540,9 @@
       "english": "thirsty",
       "difficulty": 2,
       "pronunciation": "durstig",
-      "altEnglish": [],
+      "altEnglish": [
+        "parched"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich bin durstig.",
@@ -14389,7 +15557,8 @@
       "difficulty": 1,
       "pronunciation": "krank",
       "altEnglish": [
-        "ill"
+        "ill",
+        "unwell"
       ],
       "altTarget": [],
       "example": {
@@ -14404,7 +15573,9 @@
       "english": "healthy",
       "difficulty": 1,
       "pronunciation": "gesund",
-      "altEnglish": [],
+      "altEnglish": [
+        "wholesome"
+      ],
       "altTarget": [],
       "example": {
         "de": "Gemüse macht gesund.",
@@ -14419,7 +15590,8 @@
       "difficulty": 2,
       "pronunciation": "glücklich",
       "altEnglish": [
-        "glad"
+        "glad",
+        "lucky"
       ],
       "altTarget": [
         "froh"
@@ -14437,7 +15609,8 @@
       "difficulty": 1,
       "pronunciation": "traurig",
       "altEnglish": [
-        "unhappy"
+        "unhappy",
+        "down"
       ],
       "altTarget": [],
       "example": {
@@ -14453,7 +15626,8 @@
       "difficulty": 3,
       "pronunciation": "froh",
       "altEnglish": [
-        "happy"
+        "happy",
+        "pleased"
       ],
       "altTarget": [
         "glücklich"
@@ -14472,7 +15646,8 @@
       "pronunciation": "wütend",
       "altEnglish": [
         "annoyed",
-        "cross"
+        "cross",
+        "mad"
       ],
       "altTarget": [],
       "example": {
@@ -14488,7 +15663,8 @@
       "difficulty": 3,
       "pronunciation": "nervös",
       "altEnglish": [
-        "anxious"
+        "anxious",
+        "tense"
       ],
       "altTarget": [],
       "example": {
@@ -14505,7 +15681,8 @@
       "pronunciation": "ruhig",
       "altEnglish": [
         "quiet",
-        "peaceful"
+        "peaceful",
+        "relaxed"
       ],
       "altTarget": [],
       "example": {
@@ -14536,7 +15713,9 @@
       "english": "weak",
       "difficulty": 2,
       "pronunciation": "schwach",
-      "altEnglish": [],
+      "altEnglish": [
+        "feeble"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich fühle mich schwach.",
@@ -14552,7 +15731,8 @@
       "pronunciation": "schnell",
       "altEnglish": [
         "quick",
-        "rapid"
+        "rapid",
+        "speedy"
       ],
       "altTarget": [],
       "example": {
@@ -14567,7 +15747,9 @@
       "english": "slow",
       "difficulty": 1,
       "pronunciation": "langsam",
-      "altEnglish": [],
+      "altEnglish": [
+        "sluggish"
+      ],
       "altTarget": [],
       "example": {
         "de": "Bitte fahr langsam.",
@@ -14581,7 +15763,9 @@
       "english": "early",
       "difficulty": 1,
       "pronunciation": "früh",
-      "altEnglish": [],
+      "altEnglish": [
+        "soon"
+      ],
       "altTarget": [],
       "example": {
         "de": "Ich stehe früh auf.",
@@ -14595,7 +15779,9 @@
       "english": "late",
       "difficulty": 1,
       "pronunciation": "spät",
-      "altEnglish": [],
+      "altEnglish": [
+        "late in the day"
+      ],
       "altTarget": [],
       "example": {
         "de": "Es ist schon spät.",
@@ -14609,7 +15795,9 @@
       "english": "long",
       "difficulty": 1,
       "pronunciation": "lang",
-      "altEnglish": [],
+      "altEnglish": [
+        "lengthy"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Weg ist sehr lang.",
@@ -14623,7 +15811,9 @@
       "english": "short",
       "difficulty": 1,
       "pronunciation": "kurz",
-      "altEnglish": [],
+      "altEnglish": [
+        "brief"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Film ist kurz.",
@@ -14637,7 +15827,9 @@
       "english": "high",
       "difficulty": 2,
       "pronunciation": "hoch",
-      "altEnglish": [],
+      "altEnglish": [
+        "tall"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Turm ist sehr hoch.",
@@ -14668,7 +15860,8 @@
       "difficulty": 2,
       "pronunciation": "breit",
       "altEnglish": [
-        "broad"
+        "broad",
+        "loose"
       ],
       "altTarget": [],
       "example": {
@@ -14684,7 +15877,8 @@
       "difficulty": 2,
       "pronunciation": "eng",
       "altEnglish": [
-        "tight"
+        "tight",
+        "close"
       ],
       "altTarget": [],
       "example": {
@@ -14700,7 +15894,8 @@
       "difficulty": 2,
       "pronunciation": "dick",
       "altEnglish": [
-        "fat"
+        "fat",
+        "coarse"
       ],
       "altTarget": [],
       "example": {
@@ -14716,7 +15911,8 @@
       "difficulty": 2,
       "pronunciation": "dünn",
       "altEnglish": [
-        "slim"
+        "slim",
+        "delicate"
       ],
       "altTarget": [],
       "example": {
@@ -14731,7 +15927,9 @@
       "english": "near",
       "difficulty": 2,
       "pronunciation": "nah",
-      "altEnglish": [],
+      "altEnglish": [
+        "close"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Bahnhof ist nah.",
@@ -14745,7 +15943,9 @@
       "english": "far",
       "difficulty": 3,
       "pronunciation": "fern",
-      "altEnglish": [],
+      "altEnglish": [
+        "distant"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Land ist sehr fern.",
@@ -14759,7 +15959,9 @@
       "english": "full",
       "difficulty": 2,
       "pronunciation": "voll",
-      "altEnglish": [],
+      "altEnglish": [
+        "packed"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Bus ist voll.",
@@ -14773,7 +15975,9 @@
       "english": "empty",
       "difficulty": 2,
       "pronunciation": "leer",
-      "altEnglish": [],
+      "altEnglish": [
+        "hollow"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Kühlschrank ist leer.",
@@ -14789,7 +15993,8 @@
       "pronunciation": "sicher",
       "altEnglish": [
         "sure",
-        "secure"
+        "secure",
+        "certain"
       ],
       "altTarget": [],
       "example": {
@@ -14804,7 +16009,9 @@
       "english": "possible",
       "difficulty": 2,
       "pronunciation": "möglich",
-      "altEnglish": [],
+      "altEnglish": [
+        "feasible"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das ist durchaus möglich.",
@@ -14819,7 +16026,8 @@
       "difficulty": 3,
       "pronunciation": "nötig",
       "altEnglish": [
-        "needed"
+        "needed",
+        "required"
       ],
       "altTarget": [],
       "example": {
@@ -14835,7 +16043,8 @@
       "difficulty": 2,
       "pronunciation": "toll",
       "altEnglish": [
-        "excellent"
+        "excellent",
+        "fantastic"
       ],
       "altTarget": [],
       "example": {
@@ -14851,7 +16060,8 @@
       "difficulty": 2,
       "pronunciation": "lecker",
       "altEnglish": [
-        "delicious"
+        "delicious",
+        "yummy"
       ],
       "altTarget": [],
       "example": {
@@ -14866,7 +16076,9 @@
       "english": "fresh",
       "difficulty": 2,
       "pronunciation": "frisch",
-      "altEnglish": [],
+      "altEnglish": [
+        "recent"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Brot ist frisch.",
@@ -14881,7 +16093,8 @@
       "difficulty": 2,
       "pronunciation": "bekannt",
       "altEnglish": [
-        "famous"
+        "famous",
+        "familiar"
       ],
       "altTarget": [],
       "example": {
@@ -14896,7 +16109,9 @@
       "english": "popular",
       "difficulty": 3,
       "pronunciation": "beliebt",
-      "altEnglish": [],
+      "altEnglish": [
+        "well-liked"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Lehrerin ist sehr beliebt.",
@@ -14911,7 +16126,8 @@
       "difficulty": 3,
       "pronunciation": "bequem",
       "altEnglish": [
-        "convenient"
+        "convenient",
+        "comfy"
       ],
       "altTarget": [],
       "example": {
@@ -14942,7 +16158,9 @@
       "english": "modern",
       "difficulty": 3,
       "pronunciation": "modern",
-      "altEnglish": [],
+      "altEnglish": [
+        "contemporary"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Küche ist modern.",
@@ -14957,7 +16175,8 @@
       "difficulty": 3,
       "pronunciation": "gemütlich",
       "altEnglish": [
-        "cozy"
+        "cozy",
+        "snug"
       ],
       "altTarget": [],
       "example": {
@@ -14990,7 +16209,8 @@
       "difficulty": 2,
       "pronunciation": "anders",
       "altEnglish": [
-        "otherwise"
+        "otherwise",
+        "distinct"
       ],
       "altTarget": [],
       "example": {
@@ -15034,7 +16254,8 @@
       "difficulty": 2,
       "pronunciation": "bunt",
       "altEnglish": [
-        "colorful"
+        "colorful",
+        "vivid"
       ],
       "altTarget": [],
       "example": {
@@ -15049,7 +16270,9 @@
       "english": "red",
       "difficulty": 1,
       "pronunciation": "rot",
-      "altEnglish": [],
+      "altEnglish": [
+        "crimson"
+      ],
       "altTarget": [],
       "example": {
         "de": "Die Rose ist rot.",
@@ -15133,7 +16356,9 @@
       "english": "brown",
       "difficulty": 1,
       "pronunciation": "braun",
-      "altEnglish": [],
+      "altEnglish": [
+        "chestnut"
+      ],
       "altTarget": [],
       "example": {
         "de": "Der Tisch ist braun.",
@@ -15163,7 +16388,9 @@
       "english": "pink",
       "difficulty": 2,
       "pronunciation": "rosa",
-      "altEnglish": [],
+      "altEnglish": [
+        "rose"
+      ],
       "altTarget": [],
       "example": {
         "de": "Das Kleid ist rosa.",
@@ -15191,7 +16418,9 @@
       "english": "afternoon snack",
       "difficulty": 2,
       "pronunciation": "die Jause",
-      "altEnglish": [],
+      "altEnglish": [
+        "snack"
+      ],
       "altTarget": [
         "der Snack"
       ],
@@ -15208,7 +16437,8 @@
       "difficulty": 2,
       "pronunciation": "die Stiege",
       "altEnglish": [
-        "stairs"
+        "stairs",
+        "flight of stairs"
       ],
       "altTarget": [
         "die Treppe"
@@ -15225,7 +16455,9 @@
       "english": "butcher",
       "difficulty": 3,
       "pronunciation": "der Fleischhauer",
-      "altEnglish": [],
+      "altEnglish": [
+        "meat seller"
+      ],
       "altTarget": [
         "der Metzger"
       ],
@@ -15242,7 +16474,8 @@
       "difficulty": 3,
       "pronunciation": "das Gwand",
       "altEnglish": [
-        "clothing"
+        "clothing",
+        "garments"
       ],
       "altTarget": [
         "die Kleidung"
